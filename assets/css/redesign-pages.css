@@ -1641,3 +1641,12 @@
 .rd-success__featured:hover img { transform: none; }
 .rd-success__featured-overlay { position: static; background: linear-gradient(135deg, #2563eb, #1e3a8a); padding: 1rem 1.25rem; }
 }
+
+/* ---------- Partners strip: compact sizes (home page) ---------- */
+@media (min-width: 640px) {
+  .sm\:h-11 { height: 2.75rem; }
+  .sm\:h-8 { height: 2rem; }
+  .sm\:py-6 { padding-block: 1.5rem; }
+  .sm\:mb-5 { margin-bottom: 1.25rem; }
+  .sm\:gap-10 { gap: 2.5rem; }
+}
