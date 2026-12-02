@@ -3,220 +3,79 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NIF4Erasmus - Success</title>
+    <title>NIF4Erasmus - Payment Successful</title>
+    <meta name="description" content="Your payment was successful. Here's what happens next with your NIF request." />
+    <link rel="canonical" href="https://nif4erasmus.com/success.html" />
 
-    <!-- FavIcon -->
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="assets/favicon_io/apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/favicon_io/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="assets/favicon_io/favicon-16x16.png"
-    />
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap"
-      rel="stylesheet"
-    />
-    <!-- EmailJS -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-    ></script>
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <!-- Firebase SDK -->
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NIF4Erasmus" />
+    <meta property="og:title" content="NIF4Erasmus - Payment Successful" />
+    <meta property="og:description" content="Your payment was successful. Here's what happens next with your NIF request." />
+    <meta property="og:url" content="https://nif4erasmus.com/success.html" />
+    <meta property="og:image" content="https://nif4erasmus.com/assets/images/share-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NIF4Erasmus - Payment Successful" />
+    <meta name="twitter:description" content="Your payment was successful. Here's what happens next with your NIF request." />
+    <meta name="twitter:image" content="https://nif4erasmus.com/assets/images/share-image.png" />
 
-    <!-- Tel Input -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css"
-    />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <script src="scripts/main.js"></script>
+    <style>@layer theme, base, legacy, components, utilities;</style>
+    <link rel="stylesheet" href="assets/css/figma.css" />
+    <link rel="stylesheet" href="assets/css/redesign.css" />
+    <link rel="stylesheet" href="assets/css/redesign-pages.css" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+
+    <!-- EmailJS (contact form + footer callback widget) -->
+    <script type="text/javascript" defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Firebase SDK (document uploads — order form only, loaded here for the shared script file) -->
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <!-- Tel input (footer callback widget) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+
   </head>
   <body>
-    <header>
-      <a href="index.html" class="logo">NIF 4 <br />ERASMUS</a>
-      <!-- Add this right after the logo in your header -->
-      <div class="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="about.html">ABOUT US</a></li>
-          <li><a href="index.html#services">SERVICES</a></li>
-          <li><a href="partners.html">PARTNERS</a></li>
-          <li><a href="articles.html" class="active">ARTICLES</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contacts.html">CONTACT</a></li>
-        </ul>
-      </nav>
-    </header>
-    <!-- Hero Image Section -->
-    <div id="about-hero">
-      <img src="assets/images/partners-hero.jpeg" alt="Success Page" />
-    </div>
-
-    <!-- Success Section -->
-    <section id="success" class="about-container">
-      <div class="success-content">
-        <div class="success-icon">
-          <svg viewBox="0 0 24 24" width="100" height="100">
-            <circle cx="12" cy="12" r="11" fill="#1828f8" />
-            <path
-              d="M7 13l3 3 7-7"
-              stroke="white"
-              stroke-width="2"
-              fill="none"
-            />
-          </svg>
-        </div>
-        <!-- Add this right after the success-icon div -->
-        <div class="email-status" style="display: none">
-          <p class="status-message">Sending confirmation email...</p>
-        </div>
-        <h2 class="center-aligned">PAYMENT SUCCESSFUL!</h2>
-        <div class="success-message">
-          <p>
-            Thanks for choosing NIF4Erasmus! We’re excited to help you get
-            started in Portugal!
-          </p>
-          <p>
-            Our team is now reviewing your application to make sure everything’s
-            good to go.
-          </p>
-          <p>
-            We’ll reach out to you soon via the email you added in the form.
-          </p>
-        </div>
-        <div class="next-steps">
-          <h3>WHAT'S NEXT?</h3>
-          <ol>
-            <li>Our team will review your submitted documents</li>
-            <li>
-              We will contact you via email to provide the Power of Attorney, to proceed with identity verification, or to request any required corrections
-            </li>
-            <li>
-              Once we receive the signed Power of Attorney and your identity verification is successfully completed, we will submit your NIF request 
-            </li>
-            <li>
-              You will get your Portuguese NIF by email as a PDF document which
-              is the official document issued by the Portuguese tax authority
-            </li>
-          </ol>
-        </div>
-        <div class="contact-info-box">
-          <h3>NEED HELP?</h3>
-          <p>If you have any questions, please don't hesitate to contact us:</p>
-          <ul>
-            <li>WhatsApp: <a href="tel:+351913836608">+351 913 836 608</a></li>
-            <li>
-              Email:
-              <a href="mailto:info@nif4erasmus.com">info@nif4erasmus.com</a>
-            </li>
-          </ul>
-        </div>
-        <div class="button-group">
-          <a href="index.html" class="home-btn">Return to Home</a>
-          <a href="faq.html" class="faq-btn">View FAQs</a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="footer-content">
-        <!-- Services Column -->
-        <div class="footer-column">
-          <h4>OUR SERVICES</h4>
-          <ul>
-            <li>
-              <a href="index.html#services">NIF - Portuguese Tax Number</a>
-            </li>
-            <li>
-              <a href="index.html#tax-representative">Tax Representative</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Contacts Column -->
-        <div class="footer-column">
-          <h4>CONTACTS</h4>
-          <ul>
-            <li><a href="tel:+351913836608">+351 913 836 608</a></li>
-            <li>
-              <a href="mailto:info@nif4erasmus.com">info@nif4erasmus.com</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Callback Column -->
-        <div class="footer-column">
-          <h4>REQUEST A CALLBACK</h4>
-          <p>Enter your phone number, we will contact by Whatsapp.</p>
-          <div class="callback-form">
-            <div class="phone-input">
-              <input type="tel" id="callback-phone" class="phone-field" />
+  <div class="min-h-screen bg-white text-gray-900 font-sans flex flex-col">
+    <a class="rd-skip-link" href="#main">Skip to main content</a>
+    <nav aria-label="Main" class="relative w-full bg-white border-b border-gray-100 z-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a class="flex items-center gap-2 cursor-pointer" href="index.html"><img alt="NIF4Erasmus" class="h-8 w-auto object-contain" src="assets/fg/logo-no-background-CCiE5oLl.png"/></a><div class="hidden md:flex items-center gap-8"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="about.html">About Us</a><div class="relative group"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors py-2 inline-block" data-rd-scroll="services" href="index.html#services">Services</a><div class="absolute top-full left-0 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 transform origin-top -translate-y-2 group-hover:translate-y-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium rounded-t-xl" data-rd-scroll="services" href="index.html#services">NIF</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="services" href="index.html#services">NIF &amp; Tax Representative</a><div class="relative group/sub border-t border-gray-50 rounded-b-xl"><a class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium flex items-center justify-between rounded-b-xl" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services<svg class="lucide lucide-chevron-right w-4 h-4 text-gray-400 group-hover/sub:text-blue-600 transition-colors" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></a><div class="absolute top-0 left-full ml-1 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-200 z-50 overflow-hidden transform origin-left -translate-x-2 group-hover/sub:translate-x-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">AIMA Documents Review</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">NIF Address Update</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Legal Letters</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Rental Contract Review</a></div></div></div></div></div></div><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors inline-block" data-rd-scroll="how-it-works" href="index.html#how-it-works">How it works</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="articles.html">Articles</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="faq.html">FAQ</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="contacts.html">Contact</a><a href="form.html"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[&gt;svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium" data-slot="button">Request Service</span></a></div><button aria-expanded="false" aria-label="Open menu" class="md:hidden p-2 text-gray-600 hover:text-blue-600 transition-colors" data-rd-nav-toggle="" type="button"><svg class="lucide lucide-menu h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></div>
+        <div class="md:hidden border-t border-gray-100 bg-white" data-rd-nav-mobile>
+          <div class="px-4 py-4 space-y-3">
+            <a href="about.html" class="block w-full text-left py-2 text-gray-600 font-medium">About Us</a>
+            <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-2 text-gray-600 font-medium">Services</a>
+            <div class="pl-4 space-y-2 border-l-2 border-blue-50 ml-2 my-1">
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF</a>
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF &amp; Tax Representative</a>
+              <button type="button" data-rd-nav-subtoggle aria-expanded="false" class="w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium flex items-center justify-between">
+                Other Legal Services
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+              </button>
+              <div data-rd-nav-sub class="pl-4 space-y-2 mt-1 border-l border-gray-100 ml-2">
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">AIMA Documents Review</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">NIF Address Update</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Legal Letters</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Rental Contract Review</a>
+              </div>
             </div>
-            <button class="contact-btn">Contact me</button>
+            <a href="index.html#how-it-works" data-rd-scroll="how-it-works" class="block w-full text-left py-2 text-gray-600 font-medium">How it works</a>
+            <a href="articles.html" class="block w-full text-left py-2 text-gray-600 font-medium">Articles</a>
+            <a href="faq.html" class="block w-full text-left py-2 text-gray-600 font-medium">FAQ</a>
+            <a href="contacts.html" class="block w-full text-left py-2 text-gray-600 font-medium">Contact</a>
+            <a href="form.html" class="block w-full mt-4"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium w-full">Request Service</span></a>
           </div>
         </div>
-      </div>
+</nav>
+    <main id="main" class="flex-grow">
+<div class="min-h-screen bg-white py-8 sm:py-12 font-sans"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center max-w-3xl mx-auto mb-10"><div class="inline-flex items-center justify-center p-3 bg-blue-600 rounded-full mb-4 shadow-lg shadow-blue-200"><svg class="lucide lucide-circle-check w-12 h-12 text-yellow-400" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></div><h1 class="text-3xl sm:text-4xl lg:text-5xl tracking-tight font-bold text-gray-900 mb-4">Payment <span class="text-blue-600">successful!</span></h1><p class="text-base sm:text-lg text-gray-600 mb-6 text-justify">Thank you for your order. Your request for a Portuguese NIF has been successfully received and our team is already working on it. Your order reference is <strong class="text-gray-900 bg-gray-100 px-2 py-1 rounded" data-rd-order-ref="">#NIF4E</strong>.</p></div><div class="bg-blue-50/50 rounded-2xl p-6 sm:p-8 border border-blue-100 mb-10 max-w-4xl mx-auto"><div class="flex flex-col md:flex-row gap-6 items-start"><div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-blue-600/20"><svg class="lucide lucide-mail w-6 h-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></div><div><h2 class="text-2xl sm:text-3xl tracking-tight font-bold text-gray-900 mb-3">Check your <span class="text-blue-600">email</span> now</h2><p class="text-gray-700 text-base leading-relaxed text-justify">We've just sent you a confirmation email containing a secure link to <strong class="text-gray-900">verify your identity</strong>. Please complete this mandatory step as soon as possible so that our lawyers can proceed with your application. Without this verification, your process is paused. <strong class="text-gray-900">Important: Please check your SPAM folder</strong> if you don't see the email in your primary inbox within the next few minutes.</p></div></div></div><div class="mb-12 max-w-4xl mx-auto"><h2 class="text-2xl sm:text-3xl tracking-tight font-bold text-gray-900 mb-8 text-center">What happens <span class="text-blue-600">next?</span></h2><div class="grid md:grid-cols-3 gap-6 relative"><div class="hidden md:block absolute top-6 left-[15%] right-[15%] h-0.5 bg-gray-200 z-0"></div><div class="relative z-10 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center text-center"><div class="w-12 h-12 rounded-full bg-white border-4 border-blue-50 text-blue-600 flex items-center justify-center font-bold text-lg mb-3 shadow-sm">1</div><h3 class="font-bold text-lg text-blue-600 mb-2">Verify Identity</h3><p class="text-gray-600 text-sm text-justify leading-relaxed">Click the link in the email we just sent you to securely verify your identity. This is a quick and automated process.</p></div><div class="relative z-10 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center text-center"><div class="w-12 h-12 rounded-full bg-white border-4 border-blue-50 text-blue-600 flex items-center justify-center mb-3 shadow-sm"><svg class="lucide lucide-file-text w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></div><h3 class="font-bold text-lg text-blue-600 mb-2">Document Review</h3><p class="text-gray-600 text-sm text-justify leading-relaxed">Our legal team will carefully review your submitted documents and draft your Power of Attorney to represent you.</p></div><div class="relative z-10 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center text-center"><div class="w-12 h-12 rounded-full bg-white border-4 border-blue-50 text-blue-600 flex items-center justify-center mb-3 shadow-sm"><svg class="lucide lucide-clock w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div><h3 class="font-bold text-lg text-blue-600 mb-2">We’ll Be in Touch</h3><p class="text-gray-600 text-sm text-justify leading-relaxed">Within 24 to 72 hours, we will contact you via email with detailed instructions on how to sign the Power of Attorney.</p></div></div><p class="mt-6 text-center text-xs sm:text-sm text-gray-500 font-medium">Your NIF is requested only after your identity is verified and we receive the signed Power of Attorney.</p></div><div class="grid md:grid-cols-2 gap-6 mb-12"><div class="bg-blue-800 rounded-2xl p-6 sm:p-8 shadow-xl text-white flex flex-col h-full relative overflow-hidden group"><div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/20 rounded-full blur-3xl group-hover:bg-blue-500/30 transition-colors duration-700"></div><div class="relative z-20 flex-1 flex flex-col"><h2 class="text-2xl sm:text-3xl tracking-tight font-bold mb-3">Essential <span class="text-blue-400">guides</span></h2><p class="text-gray-300 mb-6 text-base text-justify">Prepare for your arrival in Portugal while you wait for your NIF. Start with our most popular guide for students.</p><a class="block relative h-48 rounded-xl overflow-hidden group/card shadow-2xl no-underline" href="navegante-pass.html"><img alt="Free Navegante Pass" class="absolute inset-0 w-full h-full object-cover group-hover/card:scale-105 transition-transform duration-700" height="630" loading="lazy" src="assets/images/articles/navegante-card-photo.jpg" width="1000"/><div class="absolute inset-0 bg-gradient-to-t from-blue-900 via-blue-900/40 to-transparent flex flex-col justify-end p-5"><div class="bg-blue-600 text-white text-[10px] font-bold px-2 py-1 rounded-full w-max mb-2 uppercase tracking-wider">Featured Article</div><h3 class="font-bold text-xl text-white mb-1 group-hover/card:text-blue-300 transition-colors">Free Navegante Pass for Students</h3><div class="text-blue-400 font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover/card:gap-3 transition-all">Read Full Guide <svg class="lucide lucide-arrow-right w-3 h-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></div></div></a></div></div><div class="bg-gray-50 rounded-2xl p-6 sm:p-8 border border-gray-100 flex flex-col h-full"><h2 class="text-2xl sm:text-3xl tracking-tight font-bold text-gray-900 mb-3">Need more <span class="text-blue-600">help?</span></h2><p class="text-gray-600 mb-6 text-base text-justify">Navigating Portuguese bureaucracy can be challenging. We can also assist you with other essential services for your stay.</p><div class="space-y-3 flex-1"><a class="group bg-white border border-gray-200 hover:border-blue-300 rounded-xl p-4 transition-all hover:shadow-md cursor-pointer flex items-center gap-4 no-underline" href="contacts.html"><div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors"><svg class="lucide lucide-file-search w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path><path d="m9 18-1.5-1.5"></path><circle cx="5" cy="14" r="3"></circle></svg></div><div><h3 class="font-bold text-base text-gray-900 mb-0.5 group-hover:text-blue-600 transition-colors">D4 Student Visa Review</h3><p class="text-xs text-gray-500 text-justify">Expert review of your visa application documents.</p></div></a><a class="group bg-white border border-gray-200 hover:border-blue-300 rounded-xl p-4 transition-all hover:shadow-md cursor-pointer flex items-center gap-4 no-underline" href="contacts.html"><div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors"><svg class="lucide lucide-house w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg></div><div><h3 class="font-bold text-base text-gray-900 mb-0.5 group-hover:text-blue-600 transition-colors">Rental Contract Review</h3><p class="text-xs text-gray-500 text-justify">Have our legal experts review your rental contract.</p></div></a></div><a class="mt-6 block no-underline" href="contacts.html"><span class="inline-flex items-center justify-center gap-2 whitespace-nowrap disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-9 px-4 has-[&gt;svg]:px-3 w-full py-5 text-base font-bold bg-gray-900 hover:bg-blue-600 text-white transition-colors rounded-lg" data-slot="button">Contact us for these services</span></a></div></div><div class="text-center pt-6 border-t border-gray-100"><a class="inline-flex items-center gap-2 text-blue-600 font-bold hover:text-blue-800 transition-colors no-underline" href="index.html"><svg class="lucide lucide-arrow-right w-5 h-5 rotate-180" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>Return to Homepage</a></div></div></div>
+    </main>
+    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900 text-gray-400"><div class="max-w-7xl mx-auto"><div class="grid md:grid-cols-4 gap-12 mb-12"><div><div class="mb-6"><img alt="NIF4Erasmus" class="h-8 w-auto brightness-0 invert opacity-90" src="assets/fg/logo-no-background-CCiE5oLl.png"/></div><p class="text-sm leading-relaxed font-medium">Helping international students get their Portuguese NIF without the stress.</p></div><div><h4 class="text-white font-bold mb-6">Services</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF (Portuguese Tax Number)</a></li><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF and Tax Representative</a></li><li><a class="hover:text-white transition-colors text-left w-full text-sm inline-block" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Support</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors" href="about.html">About Us</a></li><li><a class="hover:text-white transition-colors" href="faq.html">FAQ</a></li><li><a class="hover:text-white transition-colors" href="contacts.html">Contact Us</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Contact</h4><ul class="space-y-4 text-sm font-medium"><li>info@nif4erasmus.com</li></ul><div class="mt-6 flex gap-4"><a aria-label="Instagram" class="text-gray-400 hover:text-white transition-colors" href="https://www.instagram.com/nif4erasmus/" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-instagram w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a><a aria-label="Facebook" class="text-gray-400 hover:text-white transition-colors" href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-facebook w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a aria-label="TikTok" class="text-gray-400 hover:text-white transition-colors" href="https://www.tiktok.com/@nif4erasmus" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.12-3.44-3.17-3.64-5.46-.22-2.18.73-4.4 2.46-5.71 1.48-1.12 3.42-1.57 5.25-1.19.01 1.38-.01 2.76.01 4.14-.94-.28-1.95-.3-2.88.08-1.15.48-1.89 1.6-1.84 2.84.05 1.25.96 2.31 2.18 2.61 1.41.34 2.91-.25 3.65-1.47.38-.63.53-1.36.5-2.09.04-5.32 0-10.65.02-15.98z"></path></svg></a></div></div></div><div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-medium"><div>© 2025 NIF4Erasmus. All rights reserved.</div><div class="flex gap-8"><a class="hover:text-white transition-colors" href="privacy-policy.html">Privacy Policy</a><a class="hover:text-white transition-colors" href="terms-conditions.html">Terms of Service</a></div></div></div></footer>
 
-      <!-- Footer Bottom -->
-      <div class="footer-bottom">
-        <div class="footer-links">
-          <a href="privacy-policy.html">Privacy Policy</a> |
-          <a href="terms-conditions.html">Terms and Conditions</a>
-        </div>
-        <div class="social-links">
-          <a
-            href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/facebook-icon.png" alt="Facebook" />
-          </a>
-          <a
-            href="https://www.instagram.com/nif4erasmus/"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/instagram-icon.png" alt="Instagram" />
-          </a>
-
-          <a
-            href="https://www.tiktok.com/@nif4erasmus"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/tiktok.png" alt="Tiktok" />
-          </a>
-
-          <a href="https://wa.me/351913836608" target="_blank" rel="noopener">
-            <img src="assets/images/whatsapp.png" alt="WhatsApp" />
-          </a>
-        </div>
-      </div>
-    </footer>
+    <script src="scripts/main.js" defer></script>
+    <script src="assets/js/redesign.js" defer></script>
+  </div>
   </body>
 </html>

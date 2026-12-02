@@ -3,429 +3,195 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NIF4Erasmus - NAVEGANTE PASS FOR ERASMUS STUDENTS: TRAVEL FOR FREE IN LISBON</title>
+    <title>Navegante Pass for Erasmus Students in Lisbon | NIF4Erasmus</title>
+    <meta name="description" content="Erasmus student in Lisbon? Learn how to get the Navegante pass, what you need (including a NIF) and how to travel for free." />
+    <link rel="canonical" href="https://nif4erasmus.com/navegante-pass.html" />
 
-    <!-- FavIcon -->
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="assets/favicon_io/apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/favicon_io/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="assets/favicon_io/favicon-16x16.png"
-    />
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap"
-      rel="stylesheet"
-    />
-    <!-- EmailJS -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-    ></script>
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <!-- Firebase SDK -->
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NIF4Erasmus" />
+    <meta property="og:title" content="Navegante Pass for Erasmus Students in Lisbon | NIF4Erasmus" />
+    <meta property="og:description" content="Erasmus student in Lisbon? Learn how to get the Navegante pass, what you need (including a NIF) and how to travel for free." />
+    <meta property="og:url" content="https://nif4erasmus.com/navegante-pass.html" />
+    <meta property="og:image" content="https://nif4erasmus.com/assets/images/articles/navegante-pass-figma.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Navegante Pass for Erasmus Students in Lisbon | NIF4Erasmus" />
+    <meta name="twitter:description" content="Erasmus student in Lisbon? Learn how to get the Navegante pass, what you need (including a NIF) and how to travel for free." />
+    <meta name="twitter:image" content="https://nif4erasmus.com/assets/images/articles/navegante-pass-figma.png" />
 
-    <!-- Tel Input -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css"
-    />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <style>@layer theme, base, legacy, components, utilities;</style>
+    <link rel="stylesheet" href="assets/css/figma.css" />
+    <link rel="stylesheet" href="assets/css/redesign.css" />
+    <link rel="stylesheet" href="assets/css/redesign-pages.css" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+
+    <!-- EmailJS (contact form + footer callback widget) -->
+    <script type="text/javascript" defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Firebase SDK (document uploads — order form only, loaded here for the shared script file) -->
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <!-- Tel input (footer callback widget) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+
   </head>
   <body>
-    <header>
-      <a href="index.html" class="logo">NIF 4 <br />ERASMUS</a>
-      <!-- Add this right after the logo in your header -->
-      <div class="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="about.html">ABOUT US</a></li>
-          <li><a href="index.html#services">SERVICES</a></li>
-          <li><a href="partners.html">PARTNERS</a></li>
-          <li><a href="articles.html">ARTICLES</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contacts.html">CONTACT</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <!-- Hero Image Section -->
-    <div id="about-hero">
-      <img src="assets/images/articles-hero.jpeg" alt="About Nif4Erasmus" />
-    </div>
-
-    <!-- Articles Section -->
-    <section id="article" class="about-container">
-      <h2 class="left-aligned">NAVEGANTE PASS FOR ERASMUS STUDENTS: TRAVEL FOR FREE IN LISBON
-      </h2>
-      <div class="about-content-text">
-        <p>
-          If you’re living or planning to study in Lisbon, the NAVEGANTE pass is the most practical and affordable way to move around the city and its surrounding areas.
-        </p>
-        <p>
-          The good news? If you’re an Erasmus student and under 23, you can get this pass completely free!
-        </p>
-      </div>
-
-      <!-- Update the content section -->
-      <div class="article-body">
-        <div class="article-date">12 September 2025</div>       
-        <p>
-      
-      <div class="article-body">
-        <h3>
-          🚇 What Is the NAVEGANTE Pass?
-        </h3>
-        <p>
-          The Navegante is a monthly public transport pass that allows you to travel with just one card across various transport services in the Lisbon area, including:
-        </p>
-        <ul>
-          <li>
-            Lisbon Metro
-          </li>
-          <li>
-            Carris buses and trams
-          </li>
-          <li>
-            Suburban trains (CP) – Sintra, Azambuja, Cascais lines, etc.
-          </li>
-          <li>
-            Ferries (Transtejo/Soflusa) – e.g., to Almada, Barreiro, Seixal
-          </li> 
-          <li>
-            Other operators within the Lisbon Metropolitan Area (AML)
-          </li>
-        </ul>
-        
-        <p>
-          There are different versions of the pass (e.g., Municipal or Metropolitan), but for students, the most common is the free version valid across the entire AML.
-        </p>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          🔄 What types of passes are available?
-        </h3>
-        <p> 💶 Navegante Metropolitano - €40 </p>
-        <p> Covers all public transport within the Lisbon Metropolitan Area.
-Ideal if you live outside central Lisbon (e.g., Odivelas, Loures, Almada, Oeiras, Amadora, Barreiro) or plan to travel often beyond the city.
-        </p>
-        <p> 💶 Navegante Municipal – €30 </p>
-        <p> Covers only public transport within one municipality, such as Lisbon.
-Perfect if you’ll be staying mostly in central Lisbon.
-        </p>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          🆓 Free? Yes, for anyone aged 23 or under!
-        </h3>
-        <p>
-          Since December 2024, all young people aged 4 to 23 (until the end of the month they turn 24) can get the Navegante pass completely free, even if they’re not students.
-        </p>
-        <p> Also eligible:</p>
-        <ul>
-          <li>
-            Erasmus students with temporary residence in Lisbon;
-          </li>
-          <li>
-            Higher education students up to 24 years old enrolled in integrated master's programs (like Medicine, Architecture, Pharmaceutical Sciences);
-          </li>
-          <li>
-            International students enrolled in a Portuguese university.
-          </li>
-        </ul>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          🧾 What Do You Need to Apply?
-        </h3>
-        <p>
-          To apply for your physical Navegante Card, you’ll need:
-        </p>
-        
-        <ul style="list-style: none;">
-          <li>
-            ✅ Passport or EU national ID;
-          </li>
-          <li>
-            ✅ Portuguese NIF (tax number);
-          </li>
-          <li>
-            ✅ Proof of address in Portugal (sometimes required);
-          </li>
-          <li>
-            ✅ Proof of enrollment (if you're over 23 and in an integrated degree);
-          </li>
-          <li>
-            ✅ Completed and signed Navegante application form.
-          </li>
-        </ul>
-        <p>
-          💸 Card issuance fee:
-        </p>
-        <ul>
-          <li>
-            Standard processing (up to 10 business days): €3.50 – €7.00
-          </li>
-          <li>
-            Urgent processing (same day or 24h): €6.00 – €12.00
-          </li>
-        </ul>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          📍 Where to Apply for the Card?
-        </h3>
-        <p>You can apply in person or online:</p>
-        <p>1. In Person – Available at:</p>
-        <ul>
-          <li>
-            Navegante service points
-          </li>
-          <li>
-            Carris ticket offices
-          </li>
-          <li>
-            CP (Comboios de Portugal) train stations
-          </li>
-          <li>
-            Citizen Shops (Lojas do Cidadão)
-          </li>
-        </ul>
-        <p>
-          2. Online – Through:
-        </p>
-        <ul style="list-style: none;">
-          <li>
-            🌐 <a href="https://www.navegante.pt/">www.navegante.pt</a> 
-          </li>
-          <li>
-            📱 <a href="https://www.navegante.pt/destaques-de-comunicacao/como-utilizar-a-app-navegante">Navegante App</a> 
-          </li>
-        </ul>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          🔁 How does the monthly reload work?
-        </h3>
-        <p>
-          Young people up to the age of 23 no longer need to top up their navegante pass every month. However, to benefit from this, you must activate the Youth Free Pass!
-        </p>
-        <p>
-          How? The top-up can be easily done through the navegante App, at any navegante Space, or at the Customer Service Desks of the transport operators.
-        </p>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          ⚠️ Important: Misuse = Fines!
-        </h3>
-        <p>
-          The Navegante Card is personal and non-transferable – only you can use it.
-        </p>
-        <p>
-          Ticket inspectors are active daily on trains, metros, buses, and ferries. They check:
-        </p>
-        <ul>
-          <li>
-            That you have your card with you
-          </li>
-          <li>
-            That the card is reloaded and valid
-          </li>
-          <li>
-            That the card matches the ID of the person using it
-          </li>
-        </ul>
-        <p>
-          Using someone else’s card or traveling without a valid load may result in a fine of €30 to €60.
-        </p>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          ⏳ How Long Can You Use It?
-        </h3>
-        <ul>
-          <li>
-            Until the end of the month you turn 24 (standard rule);
-          </li>
-          <li>
-            Or until age 25 if you're in a higher education integrated program.
-          </li>
-        </ul>
-
-        <div style="height: 2rem"></div>
-        <h3>  
-          🚀 Travel Freely, Save More
-        </h3>
-        <p>
-          This is an amazing way to save money during your Erasmus experience.
-The free Navegante pass gives you the freedom to explore Lisbon and the surrounding areas without worrying about transport costs.
-        </p>
-        <p>
-          From going to classes to visiting traditional neighborhoods, beaches, museums, and viewpoints – all without spending a cent on tickets!
-        </p>
-
-        <div style="height: 2rem"></div>
-        <h3>
-          ❓ Don’t Have a Portuguese NIF Yet?
-        </h3>
-        <p>
-          No worries. The NIF4Erasmus team can help you get your Portuguese tax number (NIF) easily, quickly, and 100% online.
-        </p>
-        <p>
-          🔗 Official website: www.nif4erasmus.com
-        </p>
-        <p>
-          📱 Instagram: <a href="https://www.instagram.com/nif4erasmus/#">@nif4erasmus</a>
-        </p>
-      </div>
-
-      <div>
-        <h3 class="left-aligned-brand">More Articles</h3>
-        <div class="partners-grid">
-          <a href="nif-importance.html">
-            <article class="article-card">
-              <div class="article-image">
-                <img
-                  src="assets/images/articles/nif-importance.jpeg"
-                  alt="Tax Guide"
-                />
+  <div class="min-h-screen bg-white text-gray-900 font-sans flex flex-col">
+    <a class="rd-skip-link" href="#main">Skip to main content</a>
+    <nav aria-label="Main" class="relative w-full bg-white border-b border-gray-100 z-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a class="flex items-center gap-2 cursor-pointer" href="index.html"><img alt="NIF4Erasmus" class="h-8 w-auto object-contain" src="assets/fg/logo-no-background-CCiE5oLl.png"/></a><div class="hidden md:flex items-center gap-8"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="about.html">About Us</a><div class="relative group"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors py-2 inline-block" data-rd-scroll="services" href="index.html#services">Services</a><div class="absolute top-full left-0 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 transform origin-top -translate-y-2 group-hover:translate-y-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium rounded-t-xl" data-rd-scroll="services" href="index.html#services">NIF</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="services" href="index.html#services">NIF &amp; Tax Representative</a><div class="relative group/sub border-t border-gray-50 rounded-b-xl"><a class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium flex items-center justify-between rounded-b-xl" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services<svg class="lucide lucide-chevron-right w-4 h-4 text-gray-400 group-hover/sub:text-blue-600 transition-colors" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></a><div class="absolute top-0 left-full ml-1 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-200 z-50 overflow-hidden transform origin-left -translate-x-2 group-hover/sub:translate-x-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">AIMA Documents Review</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">NIF Address Update</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Legal Letters</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Rental Contract Review</a></div></div></div></div></div></div><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors inline-block" data-rd-scroll="how-it-works" href="index.html#how-it-works">How it works</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="articles.html">Articles</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="faq.html">FAQ</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="contacts.html">Contact</a><a href="form.html"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[&gt;svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium" data-slot="button">Request Service</span></a></div><button aria-expanded="false" aria-label="Open menu" class="md:hidden p-2 text-gray-600 hover:text-blue-600 transition-colors" data-rd-nav-toggle="" type="button"><svg class="lucide lucide-menu h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></div>
+        <div class="md:hidden border-t border-gray-100 bg-white" data-rd-nav-mobile>
+          <div class="px-4 py-4 space-y-3">
+            <a href="about.html" class="block w-full text-left py-2 text-gray-600 font-medium">About Us</a>
+            <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-2 text-gray-600 font-medium">Services</a>
+            <div class="pl-4 space-y-2 border-l-2 border-blue-50 ml-2 my-1">
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF</a>
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF &amp; Tax Representative</a>
+              <button type="button" data-rd-nav-subtoggle aria-expanded="false" class="w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium flex items-center justify-between">
+                Other Legal Services
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+              </button>
+              <div data-rd-nav-sub class="pl-4 space-y-2 mt-1 border-l border-gray-100 ml-2">
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">AIMA Documents Review</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">NIF Address Update</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Legal Letters</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Rental Contract Review</a>
               </div>
-              <div class="article-content">
-                <p>The Importance of the NIF When Signing a Rental Contract</p>
-              </div>
-            </article>
-          </a>
-          <a href="renting-no-scams.html">
-            <article class="article-card">
-              <div class="article-image">
-                <img
-                  src="assets/images/articles/renting-no-scams.jpeg"
-                  alt="Tax Guide"
-                />
-              </div>
-              <div class="article-content">
-                <p>
-                  Renting a House or Room in Portugal Without Falling for Scams
-                  – A Guide for International Students
-                </p>
-              </div>
-            </article>
-          </a>
-          <a href="pass-porto.html">
-            <article class="article-card">
-              <div class="article-image">
-                <img
-                  src="assets/images/articles/pass-porto.jpg"
-                  alt="pass-porto"
-                />
-              </div>
-              <div class="article-content">
-                <p>ANDANTE PASS FOR ERASMUS STUDENTS: TRAVEL FOR FREE AROUND PORTO </p>
-              </div>
-            </article>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="footer-content">
-        <!-- Services Column -->
-        <div class="footer-column">
-          <h4>OUR SERVICES</h4>
-          <ul>
-            <li>
-              <a href="index.html#services">NIF - Portuguese Tax Number</a>
-            </li>
-            <li>
-              <a href="index.html#tax-representative">Tax Representative</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Contacts Column -->
-        <div class="footer-column">
-          <h4>CONTACTS</h4>
-          <ul>
-            <li><a href="tel:+351913836608">+351 913 836 608</a></li>
-            <li>
-              <a href="mailto:info@nif4erasmus.com">info@nif4erasmus.com</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Callback Column -->
-        <div class="footer-column">
-          <h4>REQUEST A CALLBACK</h4>
-          <p>Enter your phone number, we will contact by Whatsapp.</p>
-          <div class="callback-form">
-            <div class="phone-input">
-              <input type="tel" id="callback-phone" class="phone-field" />
             </div>
-            <button class="contact-btn">Contact me</button>
+            <a href="index.html#how-it-works" data-rd-scroll="how-it-works" class="block w-full text-left py-2 text-gray-600 font-medium">How it works</a>
+            <a href="articles.html" class="block w-full text-left py-2 text-gray-600 font-medium">Articles</a>
+            <a href="faq.html" class="block w-full text-left py-2 text-gray-600 font-medium">FAQ</a>
+            <a href="contacts.html" class="block w-full text-left py-2 text-gray-600 font-medium">Contact</a>
+            <a href="form.html" class="block w-full mt-4"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium w-full">Request Service</span></a>
+          </div>
+        </div>
+</nav>
+    <main id="main" class="flex-grow">
+      <div class="bg-white">
+      <div class="fixed top-0 left-0 h-1 bg-blue-600 z-[60] transition-all duration-100" style="width:0%" data-rd-article-progress></div>
+      <div class="pt-24 pb-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <a href="articles.html" class="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 mb-10 group transition-colors"><svg class="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="4" y2="12"/><polyline points="11 5 4 12 11 19"/></svg>Back to articles</a>
+
+          <div class="bg-white rounded-3xl shadow-md overflow-hidden mb-12 border border-gray-100">
+            <div class="h-64 md:h-80 lg:h-[24rem] w-full relative">
+              <img src="assets/images/articles/navegante-pass-figma.png" alt="Navegante Pass for Erasmus Students: Travel for Free in Lisbon" class="w-full h-full object-cover" />
+              <div class="absolute top-6 left-6"><span class="bg-blue-600 text-white text-sm font-bold px-4 py-2 rounded-full uppercase tracking-wider shadow-md">Transportation</span></div>
+            </div>
+            <div class="p-8 sm:p-12 lg:p-16">
+              <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-8">Navegante Pass for Erasmus Students: Travel for Free in Lisbon</h1>
+              <div class="flex flex-wrap items-center text-sm sm:text-base text-gray-600 gap-y-4">
+                <div class="flex items-center mr-8"><svg class="w-5 h-5 mr-2 text-blue-600" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span class="font-semibold text-gray-900">NIF4Erasmus Team</span></div>
+                <div class="flex items-center"><svg class="w-5 h-5 mr-2 text-gray-400" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg><span class="font-medium">September 12, 2025</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col lg:flex-row gap-16 relative">
+            <div class="flex-grow w-full">
+<div id="what-is" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">What is the <span class="text-blue-600">Navegante</span> Card?</h2>
+<div class="text-lg text-gray-600 leading-relaxed mb-6">If you are living or studying in Lisbon, the <strong>Navegante card</strong> is the official <strong>Lisbon public transport card</strong> and the most practical way to travel across the city and surrounding areas. Whether you are an Erasmus student, exchange student, full-degree international student, or young adult under 24, this <strong>Lisbon public transport monthly pass</strong> (often searched as the <em>Erasmus card Lisbon</em> for transport) is available free of charge.</div>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">The <strong>Navegante card</strong> functions as a <strong>Lisbon public transport monthly pass</strong> that provides unlimited travel across multiple transport services in the Lisbon Metropolitan Area (AML). The services covered include:</p>
+<div class="bg-gray-50 border border-gray-100 rounded-2xl p-8 mt-8 shadow-sm"><h3 class="text-lg font-bold text-gray-900 mb-5 flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert w-5 h-5 mr-2 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg>Covered Transport Services:</h3><div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tram-front w-4 h-4 text-blue-600" aria-hidden="true"><rect width="16" height="16" x="4" y="3" rx="2"></rect><path d="M4 11h16"></path><path d="M12 3v8"></path><path d="m8 19-2 3"></path><path d="m18 22-2-3"></path><path d="M8 15h.01"></path><path d="M16 15h.01"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Lisbon Metro</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bus w-4 h-4 text-blue-600" aria-hidden="true"><path d="M8 6v6"></path><path d="M15 6v6"></path><path d="M2 12h19.6"></path><circle cx="7" cy="18" r="2"></circle><path d="M9 18h5"></path><circle cx="16" cy="18" r="2"></circle></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Carris buses and trams</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tram-front w-4 h-4 text-blue-600" aria-hidden="true"><rect width="16" height="16" x="4" y="3" rx="2"></rect><path d="M4 11h16"></path><path d="M12 3v8"></path><path d="m8 19-2 3"></path><path d="m18 22-2-3"></path><path d="M8 15h.01"></path><path d="M16 15h.01"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">CP suburban trains</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ship w-4 h-4 text-blue-600" aria-hidden="true"><path d="M12 10.189V14"></path><path d="M12 2v3"></path><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Ferries (Transtejo/Soflusa)</span></div>
+</div></div>
+</div>
+
+<div id="types" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Types of <span class="text-blue-600">Navegante Passes</span></h2>
+<div class="flex flex-col sm:flex-row flex-wrap gap-6 my-8">
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map w-6 h-6" aria-hidden="true"><path d="M15 5.764v15"></path><path d="M9 3.236v15"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">Metropolitano (&euro;40)</h3><p class="text-gray-600 text-sm leading-relaxed">Covers all public transport across the entire Lisbon Metropolitan Area. Ideal if you live outside central Lisbon (e.g., Odivelas, Loures, Almada, Oeiras, Amadora, Cascais, or Barreiro) or plan to travel frequently beyond the city to beach and coastal destinations such as Costa da Caparica, Setúbal, Sesimbra, Sintra, Ericeira, and other coastal spots.</p></div>
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-6 h-6" aria-hidden="true"><circle cx="12" cy="10" r="3"></circle></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">Municipal (&euro;30)</h3><p class="text-gray-600 text-sm leading-relaxed">Covers transport strictly within a single municipality, such as the Lisbon city center.</p></div>
+</div>
+</div>
+
+<blockquote class="relative my-16 bg-blue-600 text-white p-8 sm:p-12 rounded-3xl shadow-xl overflow-hidden"><div class="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-white opacity-10 rounded-full blur-2xl"></div><div class="absolute bottom-0 left-0 -mb-8 -ml-8 w-32 h-32 bg-yellow-400 opacity-20 rounded-full blur-2xl"></div><div class="relative z-10 text-xl sm:text-2xl font-medium leading-relaxed italic text-center">&ldquo;The Navegante pass isn&rsquo;t just about saving money; it&rsquo;s about giving you the <span class="text-yellow-300 font-bold">freedom to explore</span> every corner of Lisbon without boundaries.&rdquo;</div></blockquote>
+
+<div id="free-access" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Free Access for <span class="text-blue-600">Everyone Under 24</span></h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">As of recent regulations, everyone aged 4 to 23 (inclusive) is eligible for a free Navegante card — regardless of whether they are students or not (and up to 24 for students in specific integrated programs). This includes:</p>
+<ul class="space-y-3 my-6 ml-4">
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">All young people up to 23 years old (inclusive), even if not studying</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Erasmus and exchange students with temporary residence in Lisbon</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">International students enrolled in a Portuguese university</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Students up to 24 years old enrolled in integrated higher education programs</span></li>
+</ul>
+<h3 class="text-lg font-medium text-gray-800 mt-6 mb-2">How Long Can You Use It?</h3>
+<ul class="space-y-3 my-6 ml-4">
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Until the end of the month you turn 24 (standard rule);</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Or until age 25 if you&rsquo;re in a higher education integrated program.</span></li>
+</ul>
+<div class="bg-purple-50 border-l-4 border-purple-500 p-6 rounded-r-xl my-8"><h4 class="flex items-center text-purple-900 font-bold mb-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info w-5 h-5 mr-2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Important: Activate Your Youth Free Pass</h4><div class="text-purple-800 leading-relaxed text-sm sm:text-base"><p class="mb-2">Young people up to the age of 23 no longer need to top up their Navegante pass every month. However, to benefit from this, you must activate the <strong>Youth Free Pass</strong>! <strong>How?</strong> The activation/top-up can be easily done through the Navegante App, at any Navegante Space, or at the Customer Service Desks of the transport operators.</p></div></div>
+</div>
+
+<div id="requirements" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Application <span class="text-blue-600">Requirements</span></h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">To apply for your physical Navegante card, you must provide the following documentation:</p>
+<div class="bg-gray-50 border border-gray-100 rounded-2xl p-8 mt-8 shadow-sm"><h3 class="text-lg font-bold text-gray-900 mb-5 flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert w-5 h-5 mr-2 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg>Required Documents:</h3><div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-check w-4 h-4 text-blue-600" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Valid Passport or EU national ID</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-pen-line w-4 h-4 text-blue-600" aria-hidden="true"><path d="M8 18h1"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Portuguese NIF</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-camera w-4 h-4 text-blue-600" aria-hidden="true"><circle cx="12" cy="13" r="3"></circle></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Passport-size photo (small ID-style photograph)</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-blue-600" aria-hidden="true"><circle cx="12" cy="10" r="3"></circle></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Proof of address in Portugal (sometimes required)</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap w-4 h-4 text-blue-600" aria-hidden="true"><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Proof of university enrollment (sometimes required)</span></div>
+</div></div>
+<div class="bg-purple-50 border-l-4 border-purple-500 p-6 rounded-r-xl my-8"><h4 class="flex items-center text-purple-900 font-bold mb-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info w-5 h-5 mr-2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Administrative Fees</h4><div class="text-purple-800 leading-relaxed text-sm sm:text-base"><p class="mb-2">Please note that while the monthly pass is free, issuing the physical card incurs a small administrative fee, ranging from &euro;3.50 to &euro;12.00, depending on the processing speed requested.</p></div></div>
+</div>
+
+<div id="where-apply" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6"><span class="text-blue-600">Where</span> to Apply</h2>
+<div class="relative border-l-2 border-gray-200 ml-4 py-4 space-y-8">
+<div class="relative pl-8"><div class="absolute -left-[15px] top-1 w-7 h-7 rounded-full bg-blue-600 border-4 border-white flex items-center justify-center shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-white" aria-hidden="true"><circle cx="12" cy="10" r="3"></circle></svg></div><h4 class="text-lg font-bold mb-1 text-gray-900">In Person</h4><div class="text-gray-700 text-base leading-relaxed">Navegante service points, Carris ticket offices, CP train stations, and Citizen Shops. In addition, the Marquês de Pombal and Campo Grande metro stations, as well as the Mercado 31 de Janeiro, have a dedicated Navegante desk where you can get your card issued on the spot.</div></div>
+<div class="relative pl-8"><div class="absolute -left-[15px] top-1 w-7 h-7 rounded-full bg-blue-600 border-4 border-white flex items-center justify-center shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mouse-pointer-click w-4 h-4 text-white" aria-hidden="true"><path d="M14 4.1 12 6"></path><path d="m5.1 8-2.9-.8"></path><path d="m6 12-1.9 2"></path><path d="M7.2 2.2 8 5.1"></path></svg></div><h4 class="text-lg font-bold mb-1 text-gray-900">Online</h4><div class="text-gray-700 text-base leading-relaxed">Via the official Navegante website or the Navegante mobile application.</div></div>
+</div>
+</div>
+
+<div id="regulations" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Card Usage and <span class="text-blue-600">Regulations</span></h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">The Navegante card is strictly personal and non-transferable. Transport inspectors frequently verify that passengers carry a valid, loaded card that matches their identification. Traveling without a valid pass or using another person&rsquo;s card may result in fines ranging from &euro;30 to &euro;60.</p>
+</div>
+
+<div id="final-thoughts" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Explore <span class="text-blue-600">Lisbon</span> Without Boundaries</h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">This is an amazing way to save money during your Erasmus, exchange, or international study experience in Portugal. The free <strong>Navegante card</strong> gives you the freedom to explore Lisbon and the surrounding areas without worrying about transport costs.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">From going to classes to visiting traditional neighborhoods, beaches, museums, and viewpoints &ndash; all without spending a cent on tickets!</p>
+</div>
+
+              <div class="mt-16 bg-blue-600 rounded-3xl p-10 text-white relative overflow-hidden group">
+                <div class="absolute top-0 right-0 -mt-10 -mr-10 w-40 h-40 bg-white/10 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
+                <div class="relative z-10 text-center sm:text-left">
+                  <h3 class="text-3xl font-bold mb-4 tracking-tight">Need help getting your NIF for the Navegante Pass?</h3>
+                  <p class="text-blue-100 text-xl mb-8 leading-relaxed max-w-2xl">Skip the queues and bureaucracy. Our lawyers represent you before the Portuguese Tax Authority so you can get your NIF without the stress, and start travelling for free.</p>
+                  <a href="form.html" class="inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 outline-none h-9 bg-white text-blue-600 hover:bg-gray-100 font-bold px-10 py-6 text-lg rounded-2xl shadow-xl transition-all hover:scale-105">Request NIF Assistance</a>
+                </div>
+              </div>
+
+              <div class="mt-24">
+                <div class="flex items-center justify-between mb-8">
+                  <h3 class="text-2xl font-bold text-gray-900">Read next</h3>
+                  <a href="articles.html" class="text-blue-600 font-bold hover:underline flex items-center gap-1">View all <svg class="w-4 h-4" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
+                </div>
+                <a href="discovering-portugal-regions.html" class="group block bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                  <div class="flex flex-col md:flex-row h-full">
+                    <div class="md:w-1/3 aspect-[4/3] md:aspect-square overflow-hidden"><img src="assets/images/articles/discovering-portugal-regions.jpeg" alt="Discovering Portugal: A Guide to the Regions" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" /></div>
+                    <div class="p-8 flex flex-col justify-center md:w-2/3">
+                      <span class="text-blue-600 text-sm font-bold uppercase tracking-wider mb-2">Guides</span>
+                      <h4 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors">Discovering Portugal: A Guide to the Regions</h4>
+                      <p class="text-gray-500 line-clamp-2">Explore more essential guides for your stay in Portugal and make your transition smoother.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-
-      <!-- Footer Bottom -->
-      <div class="footer-bottom">
-        <div class="footer-links">
-          <a href="privacy-policy.html">Privacy Policy</a> |
-          <a href="terms-conditions.html">Terms and Conditions</a>
-        </div>
-        <div class="social-links">
-          <a
-            href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/facebook-icon.png" alt="Facebook" />
-          </a>
-          <a
-            href="https://www.instagram.com/nif4erasmus/"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/instagram-icon.png" alt="Instagram" />
-          </a>
-          <a
-            href="https://www.tiktok.com/@nif4erasmus"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/tiktok.png" alt="Tiktok" />
-          </a>
-
-          <a href="https://wa.me/351913836608" target="_blank" rel="noopener">
-            <img src="assets/images/whatsapp.png" alt="WhatsApp" />
-          </a>
-        </div>
       </div>
-    </footer>
 
-    <script src="scripts/main.js"></script>
+    </main>
+    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900 text-gray-400"><div class="max-w-7xl mx-auto"><div class="grid md:grid-cols-4 gap-12 mb-12"><div><div class="mb-6"><img alt="NIF4Erasmus" class="h-8 w-auto brightness-0 invert opacity-90" src="assets/fg/logo-no-background-CCiE5oLl.png"/></div><p class="text-sm leading-relaxed font-medium">Helping international students get their Portuguese NIF without the stress.</p></div><div><h4 class="text-white font-bold mb-6">Services</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF (Portuguese Tax Number)</a></li><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF and Tax Representative</a></li><li><a class="hover:text-white transition-colors text-left w-full text-sm inline-block" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Support</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors" href="about.html">About Us</a></li><li><a class="hover:text-white transition-colors" href="faq.html">FAQ</a></li><li><a class="hover:text-white transition-colors" href="contacts.html">Contact Us</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Contact</h4><ul class="space-y-4 text-sm font-medium"><li>info@nif4erasmus.com</li></ul><div class="mt-6 flex gap-4"><a aria-label="Instagram" class="text-gray-400 hover:text-white transition-colors" href="https://www.instagram.com/nif4erasmus/" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-instagram w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a><a aria-label="Facebook" class="text-gray-400 hover:text-white transition-colors" href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-facebook w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a aria-label="TikTok" class="text-gray-400 hover:text-white transition-colors" href="https://www.tiktok.com/@nif4erasmus" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.12-3.44-3.17-3.64-5.46-.22-2.18.73-4.4 2.46-5.71 1.48-1.12 3.42-1.57 5.25-1.19.01 1.38-.01 2.76.01 4.14-.94-.28-1.95-.3-2.88.08-1.15.48-1.89 1.6-1.84 2.84.05 1.25.96 2.31 2.18 2.61 1.41.34 2.91-.25 3.65-1.47.38-.63.53-1.36.5-2.09.04-5.32 0-10.65.02-15.98z"></path></svg></a></div></div></div><div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-medium"><div>© 2025 NIF4Erasmus. All rights reserved.</div><div class="flex gap-8"><a class="hover:text-white transition-colors" href="privacy-policy.html">Privacy Policy</a><a class="hover:text-white transition-colors" href="terms-conditions.html">Terms of Service</a></div></div></div></footer>
+
+    <script src="scripts/main.js" defer></script>
+    <script src="assets/js/redesign.js" defer></script>
+  </div>
   </body>
 </html>

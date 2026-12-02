@@ -3,911 +3,118 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NIF4Erasmus - FAQ</title>
+    <title>FAQ | NIF4Erasmus</title>
+    <meta name="description" content="Answers to the most common questions about getting a Portuguese NIF, tax representation, required documents, pricing, and the NIF4Erasmus process." />
+    <link rel="canonical" href="https://nif4erasmus.com/faq.html" />
 
-    <!-- FavIcon -->
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="assets/favicon_io/apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/favicon_io/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="assets/favicon_io/favicon-16x16.png"
-    />
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap"
-      rel="stylesheet"
-    />
-    <!-- EmailJS -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-    ></script>
-    <!-- Firebase SDK -->
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <!-- Tel Input -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css"
-    />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NIF4Erasmus" />
+    <meta property="og:title" content="FAQ | NIF4Erasmus" />
+    <meta property="og:description" content="Answers to the most common questions about getting a Portuguese NIF, tax representation, required documents, pricing, and the NIF4Erasmus process." />
+    <meta property="og:url" content="https://nif4erasmus.com/faq.html" />
+    <meta property="og:image" content="https://nif4erasmus.com/assets/images/share-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FAQ | NIF4Erasmus" />
+    <meta name="twitter:description" content="Answers to the most common questions about getting a Portuguese NIF, tax representation, required documents, pricing, and the NIF4Erasmus process." />
+    <meta name="twitter:image" content="https://nif4erasmus.com/assets/images/share-image.png" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
+
+    <style>@layer theme, base, legacy, components, utilities;</style>
+    <link rel="stylesheet" href="assets/css/figma.css" />
+    <link rel="stylesheet" href="assets/css/redesign.css" />
+    <link rel="stylesheet" href="assets/css/redesign-pages.css" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+
+    <!-- EmailJS (contact form + footer callback widget) -->
+    <script type="text/javascript" defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Firebase SDK (document uploads — order form only, loaded here for the shared script file) -->
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <!-- Tel input (footer callback widget) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+
   </head>
   <body>
-    <header>
-      <a href="index.html" class="logo">NIF 4 <br />ERASMUS</a>
-      <!-- Add this right after the logo in your header -->
-      <div class="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="about.html">ABOUT US</a></li>
-          <li><a href="index.html#services">SERVICES</a></li>
-          <li><a href="partners.html">PARTNERS</a></li>
-          <li><a href="articles.html">ARTICLES</a></li>
-          <li><a href="faq.html" class="active">FAQ</a></li>
-          <li><a href="contacts.html">CONTACT</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <!-- Hero Image Section -->
-    <div id="about-hero">
-      <img
-        style="object-position: 79% center"
-        src="assets/images/faq-hero-cropped.jpeg"
-        alt="About Nif4Erasmus"
-      />
-    </div>
-
-    <!-- FAQ Title Section -->
-    <section id="faq" class="about-container">
-      <h2 class="left-aligned fade-in-up">FAQ</h2>
-      <div class="about-content-text fade-in-up">
-        <p>
-          At NIF4Erasmus, we understand that navigating the Erasmus experience
-          can raise many questions, especially when it comes to managing your
-          NIF and understanding the tax system abroad.
-        </p>
-        <p>
-          In this section, we've gathered answers to the most common questions
-          from students just like you, if you can't find what you're looking
-          for, feel free to reach out to us for further assistance!
-        </p>
-      </div>
-      <!-- about NIF Section -->
-      <div class="faq-list fade-in-up fade-in-up-delay-1">
-        <h3 class="faq-subtitle">... about NIF</h3>
-
-        <div class="faq-item">
-          <button class="faq-question">What is a NIF?</button>
-          <div class="faq-answer">
-            <p>
-              The NIF (Número de Identificação Fiscal) is your taxpayer
-              identification number in Portugal. It’s essential for many
-              everyday tasks, like signing a rental contract, opening a bank
-              account, getting a mobile phone plan, or signing up for health
-              insurance. You may also hear it called the "Número de
-              Contribuinte".
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Can I get a NIF without being in Portugal?
-          </button>
-          <div class="faq-answer">
-            <p>Yes, you can request your NIF from anywhere in the world.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            How long does it take to get my NIF?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Usually, the process of obtaining your NIF takes between 3 to 5
-              business days. This duration is subject to variation based on
-              certain factors, primarily hinging on the operational efficiency
-              of the Portuguese Tax Office.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Which nationalities does NIF4Erasmus support for this NIF service?
-          </button>
-          <div class="faq-answer">
-            <p>We support all nationalities for our NIF service.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            What documents do I need to request a NIF?
-          </button>
-          <div class="faq-answer">
-            <div class="documents-text">
-              <p class="documents-intro">
-                <b>You just need 2 documents to request your NIF: </b>
-              </p>
-              <ul class="documents-list">
-                <li>
-                  A valid identification document
-                  <ul class="nested-list">
-                    <li>For EU Citizens: National ID Card or Passport</li>
-                    <li>For Non-EU Citizens: Passport</li>
-                  </ul>
-                </li>
-                <li>Proof of address.</li>
-              </ul>
-              <p>Additional requirements apply for minors.</p>
+  <div class="min-h-screen bg-white text-gray-900 font-sans flex flex-col">
+    <a class="rd-skip-link" href="#main">Skip to main content</a>
+    <nav aria-label="Main" class="relative w-full bg-white border-b border-gray-100 z-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a class="flex items-center gap-2 cursor-pointer" href="index.html"><img alt="NIF4Erasmus" class="h-8 w-auto object-contain" src="assets/fg/logo-no-background-CCiE5oLl.png"/></a><div class="hidden md:flex items-center gap-8"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="about.html">About Us</a><div class="relative group"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors py-2 inline-block" data-rd-scroll="services" href="index.html#services">Services</a><div class="absolute top-full left-0 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 transform origin-top -translate-y-2 group-hover:translate-y-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium rounded-t-xl" data-rd-scroll="services" href="index.html#services">NIF</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="services" href="index.html#services">NIF &amp; Tax Representative</a><div class="relative group/sub border-t border-gray-50 rounded-b-xl"><a class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium flex items-center justify-between rounded-b-xl" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services<svg class="lucide lucide-chevron-right w-4 h-4 text-gray-400 group-hover/sub:text-blue-600 transition-colors" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></a><div class="absolute top-0 left-full ml-1 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-200 z-50 overflow-hidden transform origin-left -translate-x-2 group-hover/sub:translate-x-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">AIMA Documents Review</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">NIF Address Update</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Legal Letters</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Rental Contract Review</a></div></div></div></div></div></div><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors inline-block" data-rd-scroll="how-it-works" href="index.html#how-it-works">How it works</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="articles.html">Articles</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="faq.html">FAQ</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="contacts.html">Contact</a><a href="form.html"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[&gt;svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium" data-slot="button">Request Service</span></a></div><button aria-expanded="false" aria-label="Open menu" class="md:hidden p-2 text-gray-600 hover:text-blue-600 transition-colors" data-rd-nav-toggle="" type="button"><svg class="lucide lucide-menu h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></div>
+        <div class="md:hidden border-t border-gray-100 bg-white" data-rd-nav-mobile>
+          <div class="px-4 py-4 space-y-3">
+            <a href="about.html" class="block w-full text-left py-2 text-gray-600 font-medium">About Us</a>
+            <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-2 text-gray-600 font-medium">Services</a>
+            <div class="pl-4 space-y-2 border-l-2 border-blue-50 ml-2 my-1">
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF</a>
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF &amp; Tax Representative</a>
+              <button type="button" data-rd-nav-subtoggle aria-expanded="false" class="w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium flex items-center justify-between">
+                Other Legal Services
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+              </button>
+              <div data-rd-nav-sub class="pl-4 space-y-2 mt-1 border-l border-gray-100 ml-2">
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">AIMA Documents Review</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">NIF Address Update</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Legal Letters</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Rental Contract Review</a>
+              </div>
             </div>
+            <a href="index.html#how-it-works" data-rd-scroll="how-it-works" class="block w-full text-left py-2 text-gray-600 font-medium">How it works</a>
+            <a href="articles.html" class="block w-full text-left py-2 text-gray-600 font-medium">Articles</a>
+            <a href="faq.html" class="block w-full text-left py-2 text-gray-600 font-medium">FAQ</a>
+            <a href="contacts.html" class="block w-full text-left py-2 text-gray-600 font-medium">Contact</a>
+            <a href="form.html" class="block w-full mt-4"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium w-full">Request Service</span></a>
           </div>
         </div>
+</nav>
+    <main id="main" class="flex-grow">
+<div class="min-h-screen bg-gray-50 pt-32 pb-24"><div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8" data-rd-faq=""><div class="text-center mb-12"><h1 class="text-4xl sm:text-5xl lg:text-6xl tracking-tight font-bold text-gray-900 mb-6">How can we <span class="text-blue-600">help</span>?</h1><p class="text-lg text-gray-600 mb-10 max-w-2xl mx-auto">Everything you need to know about getting your NIF, tax representation, and our services.</p><div class="max-w-2xl mx-auto relative mb-12 shadow-sm rounded-xl"><svg class="lucide lucide-search w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><input aria-label="Search FAQ" class="w-full pl-12 pr-4 py-4 rounded-xl border border-gray-200 focus:border-blue-600 focus:ring-2 focus:ring-blue-100 outline-none transition-all bg-white text-lg" data-rd-faq-search="" placeholder="Search for a question..." type="text" value=""/><button class="absolute right-4 top-1/2 -translate-y-1/2 text-sm text-gray-400 hover:text-gray-600 font-medium" data-rd-faq-clear="" style="display:none" type="button">Clear</button></div></div><div class="flex flex-col sm:flex-row flex-wrap justify-center gap-3 mb-12" data-rd-active="flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-base font-bold transition-all duration-200 bg-blue-600 text-white shadow-lg shadow-blue-600/20 scale-105" data-rd-faq-catbar="" data-rd-inactive="flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-base font-bold transition-all duration-200 bg-white text-gray-600 border border-gray-200 hover:border-blue-600 hover:text-blue-600 hover:shadow-md"><button aria-selected="true" class="flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-base font-bold transition-all duration-200 bg-blue-600 text-white shadow-lg shadow-blue-600/20 scale-105" data-rd-faq-cat="general" type="button"><svg class="lucide lucide-circle-help w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>General Questions</button><button aria-selected="false" class="flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-base font-bold transition-all duration-200 bg-white text-gray-600 border border-gray-200 hover:border-blue-600 hover:text-blue-600 hover:shadow-md" data-rd-faq-cat="tax" type="button"><svg class="lucide lucide-landmark w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="3" x2="21" y1="22" y2="22"></line><line x1="6" x2="6" y1="18" y2="11"></line><line x1="10" x2="10" y1="18" y2="11"></line><line x1="14" x2="14" y1="18" y2="11"></line><line x1="18" x2="18" y1="18" y2="11"></line><polygon points="12 2 20 7 4 7"></polygon></svg>Tax Representation</button><button aria-selected="false" class="flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-base font-bold transition-all duration-200 bg-white text-gray-600 border border-gray-200 hover:border-blue-600 hover:text-blue-600 hover:shadow-md" data-rd-faq-cat="service" type="button"><svg class="lucide lucide-info w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>NIF4Erasmus Service</button></div><div class="mb-6 flex items-center justify-between" data-rd-faq-resultsbar="" style="display:none"><h2 class="text-xl font-bold text-gray-900" data-rd-faq-searchtitle="">Search results</h2><span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-bold" data-rd-faq-count="">0 results</span></div><div class="bg-white rounded-2xl border border-gray-200 p-2 sm:p-4 shadow-sm min-h-[400px]"><div class="space-y-2"><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What is a NIF?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The NIF (Número de Identificação Fiscal) is your taxpayer identification number in Portugal. It’s essential for many everyday tasks, like signing a rental contract, opening a bank account, getting a mobile phone plan, or signing up for health insurance. You may also hear it called the "Número de Contribuinte".</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Can I get a NIF without being in Portugal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, you can request your NIF from anywhere in the world.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How long does it take to get my NIF?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Applications are typically processed within 2–5 business days after submission to the Portuguese Tax Authority. Processing times may vary depending on the Tax Authority's workload and operational procedures, particularly during peak periods. This timeframe is an estimate only and does not constitute a guarantee of issuance within a specific period.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Which nationalities does NIF4Erasmus support for this NIF service?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>We support all nationalities for our NIF service.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What documents do I need to request a NIF?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>You just need 2 documents to request your NIF:</p>
+<ul><li>A valid identification document
+       <ul><li>For EU Citizens: National ID Card or Passport</li>
+<li>For Non-EU Citizens: Passport</li></ul>
+</li><li>Proof of address from your home country.</li></ul>
+<p>Additional requirements apply for minors.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What documents do I need to request a NIF for a minor/child?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>If you are applying for a NIF for a minor under the age of 18, you need to submit the following additional requirements:</p>
+<ul><li>Birth certificate, Adoption certificate, or Legal guardianship order.</li>
+<li>Copy of both parents' (or legal guardians') national identification document/passport.</li>
+<li>Proof of Address in the name of a parent or legal guardian.</li></ul></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What can I use as proof of address?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>A proof of address is a document used to verify a person's residential address for their NIF application. You can submit one of the following documents, provided it meets the conditions below:</p>
+<ul>
+<li><strong>Driver’s Licence</strong>
+<ul><li>Must be valid (not expired).</li><li>Include clear photos of both front and back.</li><li>Must clearly show your residential address and expiry date.</li></ul>
+</li>
+<li><strong>Bank Statement</strong>
+<ul><li>Must be the first page of a recent statement.</li><li>Issue date must be visible and within the last 3 months.</li><li>Must be an authentic bank statement - other documents like confirmation letters or certificates will not be accepted.</li></ul>
+</li>
+<li><strong>Utility Bill</strong>
+<ul><li>Must show the issue date (within the last 3 months).</li><li>Accepted providers include: electricity, water, mobile SIM, internet, cable, etc.</li></ul>
+</li>
+</ul>
+<p><strong>Name and surname on your proof of address:</strong> Your first name and surname on your Proof of Address must match your passport/National ID card exactly.</p>
+<p><strong>Language of the document:</strong> If the document is not written in the Roman alphabet, you need to provide an English translation.</p>
+<p><strong>Minor:</strong> If you are requesting a NIF for a minor (child under 18), please include the proof of address of one of the parents.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How can I register a NIF with a Portuguese address?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>If you are a citizen of the European Union (EU), the European Economic Area (EEA), or Switzerland you can register your NIF with a Portuguese address by providing a CRUE (Certificate of Registration of an EU Citizen - Certificado de Registo de Cidadão da União Europeia).</p>
+<p>This certificate proves that you are legally residing in Portugal as an EU citizen and allows your NIF to be officially linked to a Portuguese address. Registering your NIF with a Portuguese address is important if you want to be recognized as a tax resident in Portugal.</p>
+<p>Only EU citizens are eligible to use the CRUE for this purpose.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What is a CRUE?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>A CRUE (Certificate of Registration of an EU Citizen - Certificado de Registo de Cidadão da União Europeia) is an official document that confirms your legal residence in Portugal. It is required to register your NIF with a Portuguese address and to be recognized as a tax resident in Portugal.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Where can I get a CRUE?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>You can obtain a CRUE at the local city hall (Câmara Municipal) in the municipality where you live in Portugal. Some municipalities may require an appointment, so it’s recommended to check their website or contact them directly before visiting.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How can I register a NIF with a Portuguese address as a non-EU citizen?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>If you are a citizen of a country outside the European Union, the European Economic Area (EEA), or Switzerland, you cannot use a CRUE. Instead, you must provide one of the following documents issued by AIMA (Agência para a Integração, Migrações e Asilo):</p>
+<ul><li>A valid residence permit, or</li><li>Proof of appointment with AIMA, or</li><li>A receipt or official document confirming that your residence permit application is pending</li></ul>
+<p>These documents serve to prove your legal connection to Portugal and allow your NIF to be linked to a Portuguese address. Providing the correct documentation is essential for your NIF to reflect Portuguese tax residency, which may be important for financial, legal, and tax purposes.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Where can I find my NIF number?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>You can find your NIF in the upper left corner of the PDF document provided by Finanças.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Does the NIF have an expiry date?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>No, NIF doesn’t have an expiry date, it is issued to you for life.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Should I obtain the access password for the tax authority portal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>With your password you will be able to access the Portuguese tax office website, also known as Portal das Finanças, and through the portal, you can submit tax returns, issue and review electronic invoices, make payments, obtain certificates, update personal and business information, check fiscal status, and more, so you can manage your tax matters quickly and securely online.</p>
+<p>The password request service is included only for clients who purchase TAX REPRESENTATION service. For all other services, a password can be requested for an additional fee of €10 per request through NIF4Erasmus.</p>
+<p>Your password will be delivered to your address (EU/EEA Citizen, Norway, Iceland, and Liechtenstein, as well as citizens of Andorra and Switzerland) or fiscal representative (Non EU/EEA Citizen) by physical mail and usually takes about 3 - 4 weeks.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What are the requirements for the signed Power of Attorney?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><ul><li>The signature on the Power of Attorney must match the one on your passport/National ID card exactly.</li>
+<li>The entire signed document is in the frame.</li>
+<li>No light reflections or shadows.</li>
+<li>All details are fully legible.</li></ul></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Can I sign the Power of Attorney electronically?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes! An electronic signature is accepted provided that it matches the signature on your passport/national ID card exactly.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Do I need to notarize the Power of Attorney?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>No, you do not need to notarize the Power of Attorney document. You simply need to make sure that your signature on the Power of Attorney document matches the one on your passport exactly.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Which authority issues the NIF in Portugal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The NIF is issued by the Portuguese Tax and Customs Authority (Autoridade Tributária e Aduaneira), commonly referred to as Finanças.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Is the NIF just a number or is it a card?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The NIF (Número de Identificação Fiscal) is just a number, not a physical card. In Portugal, the physical NIF card no longer exists. Once your NIF is issued, you will receive it in digital format.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Do I need a NIF to rent a house in Portugal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, you need a NIF to rent a house in Portugal.</p>
+<p>Rental contracts must be officially registered on the Portuguese Tax Authority’s platform (Portal das Finanças), and for that, all parties involved (including the tenant) must have a valid NIF. It’s highly recommended to obtain your NIF before searching for accommodation, as most landlords will ask for it upfront.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Do I need a NIF before opening a bank account in Portugal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes. A NIF is mandatory to open a bank account in Portugal. Banks will require it as part of your identification and tax registration process.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="general" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Can I request a NIF even if I don’t stay the full semester/year in Portugal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, you can. There is no minimum stay required to obtain a NIF. Even if you’re staying in Portugal for just a few months, having a NIF is often necessary for basic tasks like signing a lease or getting a phone plan.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What is tax representation?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The tax representation is a legal service that allows non-residents in Portugal to have a representative in the country for tax purposes. This representative will handle all tax-related matters, such as filing taxes and communicating with the Portuguese tax authorities on your behalf.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Who needs a tax representative?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Getting a tax representative in Portugal is a requirement for non-EU/EEA Citizen, in order to obtain a NIF.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Is there a difference between tax representative and fiscal representative?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>No, there is no difference between a tax representative and a fiscal representative, both terms refer to the same role in Portugal.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Who will be my tax representative in Portugal?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>One of the lawyers from NIF4Erasmus will be your tax representative in Portugal, managing all the necessary paperwork and communication with the Portuguese tax authorities on your behalf.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Where can I find my fiscal representative’s information?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>You can find that information at the bottom of the document.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Can I change my tax representative?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, you can change your fiscal representative. If you wish to switch to a different representative, you will need to inform NIF4Erasmus.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Do you offer ongoing fiscal representation?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, NIF4Erasmus offers ongoing fiscal representation for non-residents. This service is available annually (105€/year), ensuring that your tax-related matters are always handled efficiently.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How to cancel your fiscal representation with NIF4Erasmus?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>To cancel your fiscal representation with NIF4Erasmus, you will need to contact us by message or email. We will guide you through the cancellation process and ensure that all necessary steps are taken to terminate your representation.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Can I be fined if I don’t have a tax representative?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, if you are a non-resident in Portugal and fail to have a tax representative when required, you could face penalties or fines. Having a tax representative ensures compliance with Portuguese tax laws.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Will you notify me when my fiscal representation expires?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, we will notify you in advance before your fiscal representation expires, so you can renew the service and continue your tax representation without any interruptions.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">When will I receive my password to Portal das Finanças?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>After NIF4Erasmus receives your NIF, we will request your password from the Portuguese tax office. Your password will be delivered to your address (EU/EEA Citizen, Norway, Iceland, and Liechtenstein, as well as citizens of Andorra and Switzerland) or fiscal representative (Non EU/EEA Citizen) by physical mail and usually takes about 3 - 4 weeks.</p>
+<p>If we are your tax representative, once your password has been received, we will send you a copy via email. You will now be able to access the Portuguese tax office website, also known as Portal das Finanças.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Do I need fiscal representation if I have a Portuguese address?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>If you have a permanent Portuguese address and are considered a resident for tax purposes, you may not need fiscal representation. However, if you are still classified as a non-resident for tax purposes, fiscal representation may still be necessary.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="tax" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How can I register a NIF with a Portuguese address as a non-EU citizen?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>If you are a citizen of a country outside the European Union, the European Economic Area (EEA), or Switzerland, you cannot use a CRUE. Instead, you must provide one of the following documents issued by AIMA (Agência para a Integração, Migrações e Asilo):</p>
+<ul><li>A valid residence permit, or</li><li>Proof of appointment with AIMA, or</li><li>A receipt or official document confirming that your residence permit application is pending</li></ul>
+<p>These documents serve to prove your legal connection to Portugal and allow your NIF to be linked to a Portuguese address. Providing the correct documentation is essential for your NIF to reflect Portuguese tax residency, which may be important for financial, legal, and tax purposes.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How does the process with NIF4Erasmus work?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The process is straightforward: first, you fill out the form, submit the required documents, and make the payment. After that, we will review the documentation. If there is anything that is not in compliance, we will ask you to provide the necessary corrections. Once everything is in order, we will send you the power of attorney for your signature. After receiving the signed power of attorney, we will submit your application to the Portuguese tax authorities (Finanças). We will guide you every step of the way to ensure a smooth experience.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What happens after I submit my documents?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Once you submit your documents, we’ll review them to ensure everything is in order. You will also be required to complete the mandatory identity verification via a trusted KYC provider, and we will send the Power of Attorney for your signature. After the signed Power of Attorney is received, we will submit your application to the Portuguese tax authorities (Finanças). You will receive your NIF directly from us, and we’ll notify you as soon as it’s ready.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Why do I need to verify my identity?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>As part of our service, we require an identity verification (IDV) using a secure KYC program. This involves confirming your identity through official documents (such as a passport or national ID) and a brief verification step via a trusted verification provider. This process is necessary to comply with legal and regulatory requirements and to ensure the secure provision of our service.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Is the service 100% online?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, the service is 100% online. You can submit your documents, communicate with us, and receive your NIF all without needing to visit our office.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Will I get help if there’s an issue with Finanças?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, if any issues arise with the Finanças, we are here to help. Our team will assist you in resolving the matter and ensuring that your NIF is issued without problems.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Is there refund if I cancel my request?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>You can request a refund before the service begins, in which case the full amount paid may be refunded. Once the power of attorney has been drafted, refunds are limited to 50% of the amount paid. After the power of attorney is signed, no refund is possible.</p>
+<p>Refund requests must be sent by email to info@nif4erasmus.com with the subject “REFUND REQUEST”, including your full name, payment date and time, and amount paid.</p>
+<p>For services contracted exclusively through digital means and paid via electronic payment platforms (such as Stripe, among others), NIF4Erasmus reserves the right to refund only the net amount received, excluding any fees or commissions charged by those platforms for processing the payments.</p>
+<p>Refunds may also be limited to 50% if the service is already in progress but delayed due to reasons attributable to the client. For more information, please consult our Terms and Conditions.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Am I entitled to any financial compensation?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>No, there is no right to any financial compensation. We do not offer financial compensation in any circumstances.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">What is included in the fee?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The fee covers the complete processing of your NIF application, including document verification, submission to the tax authorities, and our support throughout the entire process. You will receive your NIF upon completion. The password request on the tax authority portal is included only with the tax representation service.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">How much does it cost?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>The cost of the NIF service is €64, if fiscal representation is required the cost will be €105.</p>
+<p>This covers all steps in the NIF application process, and customer support until you receive your NIF. The request for your password on the tax authority portal is included only with the fiscal representation service; for other services, it can be requested through NIF4Erasmus for an additional fee of €10.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">I'm not an Erasmus/Exchange student, can I also request a NIF with NIF4Erasmus?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, absolutely! Although NIF4Erasmus was created with Erasmus students in mind, our service is open to anyone who is interested or needs a Portuguese tax number (NIF). If you´re moving to Portugal and need a NIF, we´re here to help – regardless of your student status.</p></div></details><details class="faq-item border-b border-gray-100 last:border-0 px-2 sm:px-4 rounded-lg transition-colors" data-rd-faq-item="service" name="faq"><summary class="flex flex-1 items-start justify-between gap-4 rounded-md text-left text-base sm:text-lg font-bold text-gray-900 py-5 group cursor-pointer"><span class="group-hover:text-blue-600 transition-colors pr-4">Does the NIF4Erasmus team provide other services?</span><svg aria-hidden="true" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="faq-answer pt-0 text-gray-600 text-base pb-6 pr-4 sm:pr-10"><p>Yes, we do. Since we are lawyers, we can assist with other legal services you may need. Just get in touch with us and let us know how we can help!</p></div></details></div><div class="flex-col items-center justify-center py-20 text-center" data-rd-faq-empty="" style="display:none"><div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-4"><svg aria-hidden="true" class="w-8 h-8 text-gray-400" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">No results found</h3><p class="text-gray-500 max-w-sm">We couldn't find any questions matching your search. Try using different keywords or browse our categories.</p><button class="mt-6 text-blue-600 font-bold hover:text-blue-700 underline underline-offset-4" data-rd-faq-clear="" type="button">Clear search</button></div></div><div class="mt-16 text-center bg-blue-600 p-10 rounded-3xl shadow-xl flex flex-col sm:flex-row items-center justify-between gap-8 text-left"><div class="text-left"><h3 class="text-2xl font-bold text-white mb-2">Still have questions?</h3><p class="text-blue-100 text-lg">Our team is always here to help you navigate the process.</p></div><a class="shrink-0 inline-flex items-center justify-center px-8 py-4 border-2 border-white text-lg font-bold rounded-xl text-blue-600 bg-white hover:bg-gray-50 transition-colors shadow-sm hover:shadow-md" href="contacts.html">Contact Support</a></div></div></div>
+    </main>
+    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900 text-gray-400"><div class="max-w-7xl mx-auto"><div class="grid md:grid-cols-4 gap-12 mb-12"><div><div class="mb-6"><img alt="NIF4Erasmus" class="h-8 w-auto brightness-0 invert opacity-90" src="assets/fg/logo-no-background-CCiE5oLl.png"/></div><p class="text-sm leading-relaxed font-medium">Helping international students get their Portuguese NIF without the stress.</p></div><div><h4 class="text-white font-bold mb-6">Services</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF (Portuguese Tax Number)</a></li><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF and Tax Representative</a></li><li><a class="hover:text-white transition-colors text-left w-full text-sm inline-block" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Support</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors" href="about.html">About Us</a></li><li><a class="hover:text-white transition-colors" href="faq.html">FAQ</a></li><li><a class="hover:text-white transition-colors" href="contacts.html">Contact Us</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Contact</h4><ul class="space-y-4 text-sm font-medium"><li>info@nif4erasmus.com</li></ul><div class="mt-6 flex gap-4"><a aria-label="Instagram" class="text-gray-400 hover:text-white transition-colors" href="https://www.instagram.com/nif4erasmus/" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-instagram w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a><a aria-label="Facebook" class="text-gray-400 hover:text-white transition-colors" href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-facebook w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a aria-label="TikTok" class="text-gray-400 hover:text-white transition-colors" href="https://www.tiktok.com/@nif4erasmus" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.12-3.44-3.17-3.64-5.46-.22-2.18.73-4.4 2.46-5.71 1.48-1.12 3.42-1.57 5.25-1.19.01 1.38-.01 2.76.01 4.14-.94-.28-1.95-.3-2.88.08-1.15.48-1.89 1.6-1.84 2.84.05 1.25.96 2.31 2.18 2.61 1.41.34 2.91-.25 3.65-1.47.38-.63.53-1.36.5-2.09.04-5.32 0-10.65.02-15.98z"></path></svg></a></div></div></div><div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-medium"><div>© 2025 NIF4Erasmus. All rights reserved.</div><div class="flex gap-8"><a class="hover:text-white transition-colors" href="privacy-policy.html">Privacy Policy</a><a class="hover:text-white transition-colors" href="terms-conditions.html">Terms of Service</a></div></div></div></footer>
 
-        <div class="faq-item">
-          <button class="faq-question">
-            What documents do I need to request a NIF for a minor/child?
-          </button>
-          <div class="faq-answer">
-            <div class="documents-text">
-              <p class="documents-intro">
-                <b>
-                  If you are applying for a NIF for a minor under the age of 18,
-                  you need to submit the following additional requirements:
-                </b>
-              </p>
-              <ul class="documents-list">
-                <li>
-                  Birth certificate, Adoption certificate, or Legal guardianship
-                  order.
-                </li>
-                <li>Copy of one parent's (or legal guardian) passport.</li>
-                <li>
-                  Proof of Address in the name of a parent or legal guardian.
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            What can I use as proof of address?
-          </button>
-          <div class="faq-answer">
-            <div class="documents-text">
-              <p class="documents-intro">
-                <b
-                  >A proof of address is a document used to verify a person's
-                  residential address for their NIF application. You can submit
-                  one of the following documents, provided it meets the
-                  conditions below:
-                </b>
-              </p>
-              <ul class="documents-list">
-                <li>
-                  Driver’s Licence
-                  <ul class="nested-list">
-                    <li>Must be valid (not expired).</li>
-                    <li>Include clear photos of both front and back.</li>
-                    <li>
-                      Must clearly show your residential address and expiry
-                      date.
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  Bank Statement
-                  <ul class="nested-list">
-                    <li>Must be the first page of a recent statement.</li>
-                    <li>
-                      Issue date must be visible and within the last 3 months.
-                    </li>
-                    <li>
-                      Must be an authentic bank statement - other documents like
-                      confirmation letters or certificates will not be accepted.
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  Utility Bill
-                  <ul class="nested-list">
-                    <li>
-                      Must show the issue date (within the last 3 months).
-                    </li>
-                    <li>
-                      Accepted providers include: electricity, water, mobile
-                      SIM, internet, cable, etc.
-                    </li>
-                  </ul>
-                </li>
-                <p>
-                  Name and surname on your proof of address: Your first name and
-                  surname on your Proof of Address must match your
-                  passport/National ID card exactly.
-                </p>
-                <p>
-                  Language of the document: If the document is not written in
-                  the Roman alphabet, you need to provide an English
-                  translation.
-                </p>
-                <p>
-                  <b>Minor:</b> If you are requesting a NIF for a minor (child
-                  under 18), please include the proof of address of one of the
-                  parents.
-                </p>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            How can I register a NIF with a Portuguese address? 
-          </button>
-          <div class="faq-answer">
-            <p>
-              If you are a citizen of the European Union (EU), the European Economic Area (EEA), or Switzerland you can register your NIF with a Portuguese address by providing a CRUE (Certificate of Registration of an EU Citizen - Certificado de Registo de Cidadão da União Europeia).  
-            </p>
-            <p>
-              This certificate proves that you are legally residing in Portugal as an EU citizen and allows your NIF to be officially linked to a Portuguese address. Registering your NIF with a Portuguese address is important if you want to be recognized as a tax resident in Portugal.
-              </p>
-            <p> 
-              Only EU citizens are eligible to use the CRUE for this purpose.  
-            </p>
-          </div>
-        </div> 
-
-         <div class="faq-item">
-          <button class="faq-question">
-            What is a CRUE?
-          </button>
-          <div class="faq-answer">
-            <p>
-              A CRUE (Certificate of Registration of an EU Citizen - Certificado de Registo de Cidadão da União Europeia) is an official document that confirms your legal residence in Portugal. It is required to register your NIF with a Portuguese address and to be recognized as a tax resident in Portugal. 
-            </p>
-          </div>
-        </div> 
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Where can I get a CRUE?
-          </button>
-          <div class="faq-answer">
-            <p>
-              You can obtain a CRUE at the local city hall (Câmara Municipal) in the municipality where you live in Portugal. Some municipalities may require an appointment, so it’s recommended to check their website or contact them directly before visiting. 
-            </p>
-          </div>
-        </div> 
-
-        <div class="faq-item">
-          <button class="faq-question">
-            How can I register a NIF with a Portuguese address as a non-EU citizen? 
-          </button>
-          <div class="faq-answer">
-            <p>
-              If you are a citizen of a country outside the European Union, the European Economic Area (EEA), or Switzerland, you cannot use a CRUE. Instead, you must provide one of the following documents issued by AIMA (Agência para a Integração, Migrações e Asilo):   
-           <ul class="documents-list">
-                <li>
-                  A valid residence permit, or 
-                </li>
-                <li>Proof of appointment with AIMA, or </li>
-                <li>
-                  A receipt or official document confirming that your residence permit application is pending 
-                </li>
-              </ul>
-           
-            <p> 
-              These documents serve to prove your legal connection to Portugal and allow your NIF to be linked to a Portuguese address. Providing the correct documentation is essential for your NIF to reflect Portuguese tax residency, which may be important for financial, legal, and tax purposes.   
-            </p>
-          </div>
-        </div> 
-
-        <div class="faq-item">
-          <button class="faq-question">Where can I find my NIF number?</button>
-          <div class="faq-answer">
-            <p>
-              You can find your NIF in the upper left corner of the PDF document
-              provided by Finanças.
-            </p>
-            <img
-              src="assets/images/FAQ_9.png"
-              alt="NIF location in document"
-              class="faq-image"
-            />
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Does the NIF have an expiry date?
-          </button>
-          <div class="faq-answer">
-            <p>
-              No, NIF doesn’t have an expiry date, it is issued to you for life.
-            </p>
-            <!-- TODO: Add image of NIF document -->
-          </div>
-        </div>
-
-          <div class="faq-item">
-          <button class="faq-question">
-            Should I obtain the access password for the tax authority portal? 
-          </button>
-          <div class="faq-answer">
-            <p>
-              With your password you will be able to access the Portuguese tax office website, also known as Portal das Finanças, and through the portal, you can submit tax returns, issue and review electronic invoices, make payments, obtain certificates, update personal and business information, check fiscal status, and more, so you can manage your tax matters quickly and securely online.  
-            </p>
-            <p>
-              The password request service is included only for clients who purchase TAX REPRESENTATION service. For all other services, a password can be requested for an additional fee of €10 per request through NIF4Erasmus.
-              </p>
-            <p> 
-              Your password will be delivered to your address (EU/EEA Citizen, Norway, Iceland, and Liechtenstein, as well as citizens of Andorra and Switzerland) or fiscal representative (Non EU/EEA Citizen) by physical mail and usually takes about 3 - 4 weeks. 
-            </p>
-          </div>
-        </div>
-        
-        <div class="faq-item">
-          <button class="faq-question">
-            What are the requirements for the signed Power of Attorney?
-          </button>
-          <div class="faq-answer">
-            <div class="documents-text">
-              <ul class="documents-list">
-                <li>
-                  The signature on the Power of Attorney must match the one on
-                  your passport/National ID card exactly.
-                </li>
-                <li>The entire signed document is in the frame.</li>
-                <li>No light reflections or shadows.</li>
-                <li>All details are fully legible.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Can I sign the Power of Attorney electronically?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes! An electronic signature is accepted provided that it matches
-              the signature on your passport/national ID card exactly.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Do I need to notarize the Power of Attorney?
-          </button>
-          <div class="faq-answer">
-            <p>
-              No, you do not need to notarize the Power of Attorney document.
-              You simply need to make sure that your signature on the Power of
-              Attorney document matches the one on your passport exactly.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Which authority issues the NIF in Portugal?
-          </button>
-          <div class="faq-answer">
-            <p>
-              The NIF is issued by the Portuguese Tax and Customs Authority
-              (Autoridade Tributária e Aduaneira), commonly referred to as
-              Finanças.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Is the NIF just a number or is it a card?
-          </button>
-          <div class="faq-answer">
-            <p>
-              The NIF (Número de Identificação Fiscal) is just a number, not a
-              physical card. In Portugal, the physical NIF card no longer
-              exists. Once your NIF is issued, you will receive it in digital
-              format.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Do I need a NIF to rent a house in Portugal?
-          </button>
-          <div class="faq-answer">
-            <p>Yes, you need a NIF to rent a house in Portugal.</p>
-            <p>
-              Rental contracts must be officially registered on the Portuguese
-              Tax Authority’s platform (Portal das Finanças), and for that, all
-              parties involved - including the tenant - must have a valid NIF.
-              It’s highly recommended to obtain your NIF before searching for
-              accommodation, as most landlords will ask for it upfront.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Do I need a NIF before opening a bank account in Portugal?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes. A NIF is mandatory to open a bank account in Portugal. Banks
-              will require it as part of your identification and tax
-              registration process.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Can I request a NIF even if I don’t stay the full semester/year in
-            Portugal?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, you can. There is no minimum stay required to obtain a NIF.
-              Even if you’re staying in Portugal for just a few months, having a
-              NIF is often necessary for basic tasks like signing a lease or
-              getting a phone plan.
-            </p>
-          </div>
-        </div>
-      </div>
-      <!-- about Tax Representative Section -->
-      <div class="faq-list fade-in-up fade-in-up-delay-1">
-        <h3 class="faq-subtitle">... about TAX REPRESENTATION</h3>
-
-        <div class="faq-item">
-          <button class="faq-question">What is tax representation?</button>
-          <div class="faq-answer">
-            <p>
-              The tax representation is a legal service that allows
-              non-residents in Portugal to have a representative in the country
-              for tax purposes. This representative will handle all tax-related
-              matters, such as filing taxes and communicating with the
-              Portuguese tax authorities on your behalf.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">Who needs a tax representative?</button>
-          <div class="faq-answer">
-            <p>
-              Getting a tax representative in Portugal is a requirement for
-              non-EU/EEA Citizen, in order to obtain a Portuguese NIF.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Is there a difference between tax representative and fiscal
-            representative?
-          </button>
-          <div class="faq-answer">
-            <p>
-              No, there is no difference between a tax representative and a
-              fiscal representative, both terms refer to the same role in
-              Portugal.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Who will be my tax representative in Portugal?
-          </button>
-          <div class="faq-answer">
-            <p>
-              One of the lawyers from NIF4Erasmus will be your tax
-              representative in Portugal, managing all the necessary paperwork
-              and communication with the Portuguese tax authorities on your
-              behalf.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Where can I find my fiscal representative’s information?
-          </button>
-          <div class="faq-answer">
-            <p>You can find that information at the bottom of the document.</p>
-            <img
-              src="assets/images/FAQ_23.png"
-              alt="NIF location in document"
-              class="faq-image"
-            />
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Can I change my tax representative?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, you can change your fiscal representative. If you wish to
-              switch to a different representative, you will need to inform
-              NIF4Erasmus.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Do you offer ongoing fiscal representation?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, NIF4Erasmus offers ongoing fiscal representation for
-              non-residents. This service is available annually (105€/year),
-              ensuring that your tax-related matters are always handled
-              efficiently.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            How to cancel your fiscal representation with NIF4Erasmus?
-          </button>
-          <div class="faq-answer">
-            <p>
-              To cancel your fiscal representation with NIF4Erasmus, you will
-              need to contact us by message or email. We will guide you through
-              the cancellation process and ensure that all necessary steps are
-              taken to terminate your representation.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Can I be fined if I don’t have a tax representative?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, if you are a non-resident in Portugal and fail to have a tax
-              representative when required, you could face penalties or fines.
-              Having a tax representative ensures compliance with Portuguese tax
-              laws.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Will you notify me when my fiscal representation expires?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, we will notify you in advance before your fiscal
-              representation expires, so you can renew the service and continue
-              your tax representation without any interruptions.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            When will I receive my password to Portal das Finanças?  
-          </button>
-          <div class="faq-answer">
-            <p>
-              After NIF4Erasmus receives your NIF, we will request your password from the Portuguese tax office. Your password will be delivered to your address (EU/EEA Citizen, Norway, Iceland, and Liechtenstein, as well as citizens of Andorra and Switzerland) or fiscal representative (Non EU/EEA Citizen) by physical mail and usually takes about 3 - 4 weeks.
-               </p>
-            <p> 
-              If we are your tax representative, once your password has been received, we will send you a copy via email. You will now be able to access the Portuguese tax office website, also known as Portal das Finanças.
-            </p>
-          </div>
-        </div> 
-        
-        <div class="faq-item">
-          <button class="faq-question">
-            Do I need fiscal representation if I have a Portuguese address?
-          </button>
-          <div class="faq-answer">
-            <p>
-              If you have a permanent Portuguese address and are considered a
-              resident for tax purposes, you may not need fiscal representation.
-              However, if you are still classified as a non-resident for tax
-              purposes, fiscal representation may still be necessary
-            </p>
-          </div>
-        </div>
-     
-
-        <div class="faq-item">
-          <button class="faq-question">
-            How can I register a NIF with a Portuguese address as a non-EU citizen? 
-          </button>
-          <div class="faq-answer">
-            <p>
-              If you are a citizen of a country outside the European Union, the European Economic Area (EEA), or Switzerland, you cannot use a CRUE. Instead, you must provide one of the following documents issued by AIMA (Agência para a Integração, Migrações e Asilo):   
-           <ul class="documents-list">
-                <li>
-                  A valid residence permit, or 
-                </li>
-                <li>Proof of appointment with AIMA, or </li>
-                <li>
-                  A receipt or official document confirming that your residence permit application is pending 
-                </li>
-              </ul>
-           
-            <p> 
-              These documents serve to prove your legal connection to Portugal and allow your NIF to be linked to a Portuguese address. Providing the correct documentation is essential for your NIF to reflect Portuguese tax residency, which may be important for financial, legal, and tax purposes.   
-            </p>
-          </div>
-        </div> 
-          </div> 
-
-      <!-- about NIF4Erasmus Service Section  -->
-      <div class="faq-list fade-in-up fade-in-up-delay-1">
-        <h3 class="faq-subtitle">... about NIF4Erasmus service</h3>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            How does the process with NIF4Erasmus work?
-          </button>
-          <div class="faq-answer">
-            <p>
-              The process is straightforward: first, you fill out the form,
-              submit the required documents, and make the payment. After that,
-              we will review the documentation. If there is anything that is not
-              in compliance, we will ask you to provide the necessary
-              corrections. Once everything is in order, we will send you the
-              power of attorney for your signature. After receiving the signed
-              power of attorney, we will submit your application to the
-              Portuguese tax authorities (Finanças). We will guide you every
-              step of the way to ensure a smooth experience.
-            </p>
-          </div>
-        </div>
-
-         <div class="faq-item">
-          <button class="faq-question">
-            What happens after I submit my documents?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Once you submit your documents, we’ll review them to ensure everything is in order. You will also be required to complete the mandatory identity verification via a trusted KYC provider, and we will send the Power of Attorney for your signature. After the signed Power of Attorney is received, we will submit your application to the Portuguese tax authorities (Finanças). You will receive your NIF directly from us, and we’ll notify you as soon as it’s ready.
-            </p>
-          </div>
-        </div>
-        
-        <div class="faq-item">
-          <button class="faq-question">
-            Why do I need to verify my identity?
-          </button>
-          <div class="faq-answer">
-            <p>
-              As part of our service, we require an identity verification (IDV) using a secure KYC program. This involves confirming your identity through official documents (such as a passport or national ID) and a brief verification step via a trusted verification provider. This process is necessary to comply with legal and regulatory requirements and to ensure the secure provision of our service. 
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">Is the service 100% online?</button>
-          <div class="faq-answer">
-            <p>
-              Yes, the service is 100% online. You can submit your documents,
-              communicate with us, and receive your NIF all without needing to
-              visit our office.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Will I get help if there’s an issue with Finanças?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, if any issues arise with the Finanças, we are here to help.
-              Our team will assist you in resolving the matter and ensuring that
-              your NIF is issued without problems.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Is there refund if I cancel my request?
-          </button>
-          <div class="faq-answer">
-            <p>
-              You can request a refund before the service begins, in which case the full amount paid may be refunded. Once the power of attorney has been drafted, refunds are limited to 50% of the amount paid.  After the power of attorney is signed, no refund is possible. 
-               </p>
-            <p> 
-              Refund requests must be sent by email to info@nif4erasmus.com with the subject “REFUND REQUEST”, including your full name, payment date and time, and amount paid. 
-               </p>
-            <p> 
-              For services contracted exclusively through digital means and paid via electronic payment platforms (such as Stripe, among others), NIF4Erasmus reserves the right to refund only the net amount received, excluding any fees or commissions charged by those platforms for processing the payments. 
-               </p>
-            <p> 
-              Refunds may also be limited to 50% if the service is already in progress but delayed due to reasons attributable to the client. For more information, please consult our Terms and Conditions. 
-            </p>
-          </div>
-        </div>
-
-         <div class="faq-item">
-          <button class="faq-question">
-            Am I entitled to any financial compensation?
-          </button>
-          <div class="faq-answer">
-            <p>
-              No, there is no right to any financial compensation. We do not offer financial compensation in any circumstances.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">What is included in the fee?</button>
-          <div class="faq-answer">
-            <p>
-              The fee covers the complete processing of your NIF application, including document verification, submission to the tax authorities, and our support throughout the entire process. You will receive your NIF upon completion. The password request on the tax authority portal is included only with the tax representation service.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">How much does it cost?</button>
-          <div class="faq-answer">
-            <p>
-              The cost of the NIF service is €64, if fiscal representation is
-              required the cost will be €105.
-            </p>
-            <p>
-              This covers all steps in the NIF application process, and customer support until you receive your NIF. The request for your password on the tax authority portal is included only with the fiscal representation service; for other services, it can be requested through NIF4Erasmus for an additional fee of €10.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            I´m not an Erasmus student, can i also request a NIF with
-            NIF4Erasmus?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, absolutely! Although NIF4Erasmus was created with Erasmus
-              students in mind, our service is open to anyone who is interested
-              or needs a Portuguese tax number (NIF). If you´re moving to
-              Portugal and need a NIF, we´re here to help – regardless of your
-              student status.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Does the NIF4Erasmus team provide other services?
-          </button>
-          <div class="faq-answer">
-            <p>
-              Yes, we do. Since we are lawyers, we can assist with other legal
-              services you may need. Just get in touch with us and let us know
-              how we can help!
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="about-content-text fade-in-up fade-in-up-delay-2">
-        <p>
-          Didn’t find the answer you were looking for? Reach out to us by email
-          or message and we’ll be happy to assist you.
-        </p>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="footer-content">
-        <!-- Services Column -->
-        <div class="footer-column">
-          <h4>OUR SERVICES</h4>
-          <ul>
-            <li>
-              <a href="index.html#services">NIF - Portuguese Tax Number</a>
-            </li>
-            <li>
-              <a href="index.html#tax-representative">Tax Representative</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Contacts Column -->
-        <div class="footer-column">
-          <h4>CONTACTS</h4>
-          <ul>
-            <li><a href="tel:+351913836608">+351 913 836 608</a></li>
-            <li>
-              <a href="mailto:info@nif4erasmus.com">info@nif4erasmus.com</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Callback Column -->
-        <div class="footer-column">
-          <h4>REQUEST A CALLBACK</h4>
-          <p>Enter your phone number, we will contact by Whatsapp.</p>
-          <div class="callback-form">
-            <div class="phone-input">
-              <input type="tel" id="callback-phone" class="phone-field" />
-            </div>
-            <button class="contact-btn">Contact me</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Footer Bottom -->
-      <div class="footer-bottom">
-        <div class="footer-links">
-          <a href="privacy-policy.html">Privacy Policy</a> |
-          <a href="terms-conditions.html">Terms and Conditions</a>
-        </div>
-        <div class="social-links">
-          <a
-            href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/facebook-icon.png" alt="Facebook" />
-          </a>
-          <a
-            href="https://www.instagram.com/nif4erasmus/"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/instagram-icon.png" alt="Instagram" />
-          </a>
-          <a
-            href="https://www.tiktok.com/@nif4erasmus"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/tiktok.png" alt="Tiktok" />
-          </a>
-
-          <a href="https://wa.me/351913836608" target="_blank" rel="noopener">
-            <img src="assets/images/whatsapp.png" alt="WhatsApp" />
-          </a>
-        </div>
-      </div>
-    </footer>
-    <script src="scripts/main.js"></script>
+    <script src="scripts/main.js" defer></script>
+    <script src="assets/js/redesign.js" defer></script>
+  </div>
   </body>
 </html>

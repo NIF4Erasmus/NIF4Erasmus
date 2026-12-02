@@ -3,395 +3,208 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NIF4Erasmus - Renting a House or Room in Portugal Without Falling for Scams – A Guide
-        for International Students</title>
+    <title>Renting in Portugal Without Falling for Scams | NIF4Erasmus</title>
+    <meta name="description" content="Looking for a home in Portugal? Learn how to spot rental scams, what to check before paying and how to rent a room or house safely." />
+    <link rel="canonical" href="https://nif4erasmus.com/renting-no-scams.html" />
 
-    <!-- FavIcon -->
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="assets/favicon_io/apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/favicon_io/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="assets/favicon_io/favicon-16x16.png"
-    />
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap"
-      rel="stylesheet"
-    />
-    <!-- EmailJS -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-    ></script>
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <!-- Firebase SDK -->
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NIF4Erasmus" />
+    <meta property="og:title" content="Renting in Portugal Without Falling for Scams | NIF4Erasmus" />
+    <meta property="og:description" content="Looking for a home in Portugal? Learn how to spot rental scams, what to check before paying and how to rent a room or house safely." />
+    <meta property="og:url" content="https://nif4erasmus.com/renting-no-scams.html" />
+    <meta property="og:image" content="https://nif4erasmus.com/assets/images/articles/renting-no-scams.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Renting in Portugal Without Falling for Scams | NIF4Erasmus" />
+    <meta name="twitter:description" content="Looking for a home in Portugal? Learn how to spot rental scams, what to check before paying and how to rent a room or house safely." />
+    <meta name="twitter:image" content="https://nif4erasmus.com/assets/images/articles/renting-no-scams.jpeg" />
 
-    <!-- Tel Input -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css"
-    />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <style>@layer theme, base, legacy, components, utilities;</style>
+    <link rel="stylesheet" href="assets/css/figma.css" />
+    <link rel="stylesheet" href="assets/css/redesign.css" />
+    <link rel="stylesheet" href="assets/css/redesign-pages.css" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+
+    <!-- EmailJS (contact form + footer callback widget) -->
+    <script type="text/javascript" defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Firebase SDK (document uploads — order form only, loaded here for the shared script file) -->
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+    <!-- Tel input (footer callback widget) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+
   </head>
   <body>
-    <header>
-      <a href="index.html" class="logo">NIF 4 <br />ERASMUS</a>
-      <!-- Add this right after the logo in your header -->
-      <div class="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="about.html">ABOUT US</a></li>
-          <li><a href="index.html#services">SERVICES</a></li>
-          <li><a href="partners.html">PARTNERS</a></li>
-          <li><a href="articles.html">ARTICLES</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contacts.html">CONTACT</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <!-- Hero Image Section -->
-    <div id="about-hero">
-      <img src="assets/images/articles-hero.jpeg" alt="About Nif4Erasmus" />
-    </div>
-
-    <!-- Articles Section -->
-    <section id="article" class="about-container">
-      <h2 class="left-aligned">
-        Renting a House or Room in Portugal Without Falling for Scams – A Guide
-        for International Students
-      </h2>
-      <div class="about-content-text">
-        <p>
-          Moving to Portugal as an international student is an exciting
-          adventure, and one of the very first and most important steps is
-          finding a place to live.
-        </p>
-        <p>
-          Unfortunately, the rental market also comes with some risks,
-          especially for newcomers who are not yet familiar with the local
-          context. According to data released by the Public Security Police
-          (PSP), there were 1,500 reports of rental fraud involving fake
-          property listings in 2024 alone.
-        </p>
-        <p>
-          This article is a collection of best practices and red flags to watch
-          out for. It’s not a strict rulebook, but it can help you avoid trouble
-          and feel more confident and secure while looking for accommodation.
-        </p>
-      </div>
-
-      <!-- Update the content section -->
-      <div class="article-body">
-        <div class="article-date">20 June 2025</div>
-        <img
-          src="assets/images/articles/renting-no-scams.jpeg"
-          alt="Article content image"
-          class="article-content-image"
-        />
-        <h3>🧭 Finding the Right Place: Where to Start</h3>
-        <p>
-          Start with dedicated platforms for finding properties. Some of the
-          most well-known and widely used are:
-        </p>
-        <ul>
-          <li>Idealista.pt</li>
-          <li>Imovirtual</li>
-          <li>Uniplaces</li>
-          <li>Spotahome</li>
-          <li>Inlife Housing</li>
-          <li>Flatio</li>
-        </ul>
-        <p>
-          You can also search in Facebook groups dedicated to students or
-          Erasmus communities, but be extra cautious — not all listings in these
-          groups are verified or legitimate.
-        </p>
-        <p>
-          Additionally, check if you know someone who has already lived in
-          Portugal, especially in the city where you'll be doing your Erasmus.
-          And don’t forget to see if there are student residences in your
-          destination city — they might be a good option for you.
-        </p>
-        <div style="height: 2rem"></div>
-        <h3>🚩 Warning Signs in Listings</h3>
-        <p>Here are some signs that a listing might be a scam:</p>
-        <ul>
-          <li>
-            The “owner” claims to be outside of Portugal and cannot show the
-            property.
-          </li>
-          <li>An offer with a price that’s too good to be true.</li>
-          <li>
-            They ask you to pay upfront (rent or deposit) before you even visit
-            the place.
-          </li>
-          <li>
-            They insist on closing the deal quickly, creating a sense of urgency
-            or pressure, even threatening that you’ll lose an “amazing
-            discount.”
-          </li>
-          <li>They use untraceable payment methods.</li>
-          <li>Listing with vague descriptions.</li>
-          <li>They refuse video calls or avoid providing clear information.</li>
-          <li>The images look generic or appear in other listings.</li>
-        </ul>
-        <div style="height: 2rem"></div>
-        <h3>🔍 How to Verify if a Listing Is Reliable</h3>
-        <p>
-          Before making any decisions, try to confirm the authenticity of the
-          offer:
-        </p>
-        <ul>
-          <li>
-            Request an in-person visit or, if you’re not yet in Portugal, a
-            video call.
-          </li>
-          <li>
-            Search the address on Google Maps to see if the building or house
-            actually exists.
-          </li>
-          <li>
-            Search the name of the landlord, real estate agency, or the company
-            responsible.
-          </li>
-          <li>
-            Do a reverse image search on Google to check if the images appear in
-            other listings.
-          </li>
-
-          <li>Compare the price with similar properties in the same area.</li>
-          <li>
-            If possible, ask for help from someone who already lives in Portugal
-            or speaks Portuguese.
-          </li>
-        </ul>
-        <div style="height: 2rem"></div>
-        <h3>📄 Rental Contract: An Essential Document</h3>
-        <p>
-          Regardless of the lease duration, always demand a written contract!
-          This document should include, among other things:
-        </p>
-        <ul>
-          <li>The information of both the landlord and the tenant</li>
-          <li>The monthly rent amount and the payment due date</li>
-          <li>The contract duration</li>
-          <li>The requested security deposit</li>
-          <li>Which expenses are (or are not) included</li>
-        </ul>
-        <p>
-          Never provide sensitive personal documents unless there is a clear
-          need for signing a rental contract.
-        </p>
-        <div style="height: 2rem"></div>
-        <p>
-          Additionally, it is important for the tenant to have and provide their
-          NIF (tax identification number) so that it is included in the rental
-          contract. This is essential to ensure their rights and protect against
-          any landlord abuses.
-        </p>
-        <p>
-          If you want to learn more about rental contracts in Portugal,
-          understand some legal limits imposed on landlords, and get to know
-          your rights, click on our article
-          <a href="rental-contract.html">here</a>.
-        </p>
-        <div style="height: 2rem"></div>
-        <h3>🆔 Why Do You Need a NIF to Rent a Home in Portugal?</h3>
-        <p>
-          For a contract to be unequivocally valid under the law, it must be
-          declared to the Finanças, that is, the Portuguese Tax and Customs
-          Authority (Autoridade Tributária e Aduaneira), and for this, both
-          parties need to have a NIF (tax identification number).
-        </p>
-        <p>
-          For this reason, it’s very important that you obtain your portuguese
-          NIF — you can even do this before you start searching for housing or
-          arrive in Portugal. If you don’t have your NIF yet, the good news is
-          that NIF4Erasmus takes care of everything for you, 100% online,
-          offering the simplest and most accessible process on the market.
-        </p>
-        <p>
-          To learn more about the importance of the NIF when signing your rental
-          contract, check out our <a href="nif-importance.html">article</a>.
-        </p>
-        <div style="height: 2rem"></div>
-        <h3>🎓 You’re Not Alone!</h3>
-        <p>If you have any doubts, don’t hesitate to seek help:</p>
-        <ul>
-          <li>Universities have support offices for international students.</li>
-          <li>
-            There are Erasmus groups, student associations, and forums with
-            useful tips.
-          </li>
-          <li>
-            NIF4Erasmus is available to guide you legally with practical
-            information and personalized support tailored to your needs. Get in
-            touch!
-          </li>
-        </ul>
-        <div style="height: 2rem"></div>
-        <h3>✅ Key Takeaways</h3>
-        <p>
-          Finding a house or room in Portugal can seem complicated at first, but
-          with the right information and caution, it’s perfectly possible to
-          avoid scams.
-        </p>
-        <p>
-          Remember: be wary of rushing, check everything you can, and always ask
-          for a <a href="nif-importance.html">legal rent receipt</a>. And, of
-          course, make sure you get your NIF sorted from the start — it’s the
-          key to formalizing everything safely.
-        </p>
-      </div>
-
-      <div>
-        <h3 class="left-aligned-brand">More Articles</h3>
-        <div class="partners-grid">
-          <a href="nif-importance.html">
-            <article class="article-card">
-              <div class="article-image">
-                <img
-                  src="assets/images/articles/nif-importance.jpeg"
-                  alt="Tax Guide"
-                />
+  <div class="min-h-screen bg-white text-gray-900 font-sans flex flex-col">
+    <a class="rd-skip-link" href="#main">Skip to main content</a>
+    <nav aria-label="Main" class="relative w-full bg-white border-b border-gray-100 z-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a class="flex items-center gap-2 cursor-pointer" href="index.html"><img alt="NIF4Erasmus" class="h-8 w-auto object-contain" src="assets/fg/logo-no-background-CCiE5oLl.png"/></a><div class="hidden md:flex items-center gap-8"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="about.html">About Us</a><div class="relative group"><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors py-2 inline-block" data-rd-scroll="services" href="index.html#services">Services</a><div class="absolute top-full left-0 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 transform origin-top -translate-y-2 group-hover:translate-y-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium rounded-t-xl" data-rd-scroll="services" href="index.html#services">NIF</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="services" href="index.html#services">NIF &amp; Tax Representative</a><div class="relative group/sub border-t border-gray-50 rounded-b-xl"><a class="w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium flex items-center justify-between rounded-b-xl" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services<svg class="lucide lucide-chevron-right w-4 h-4 text-gray-400 group-hover/sub:text-blue-600 transition-colors" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></a><div class="absolute top-0 left-full ml-1 w-64 bg-white border border-gray-100 shadow-xl rounded-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-200 z-50 overflow-hidden transform origin-left -translate-x-2 group-hover/sub:translate-x-0"><div class="py-2"><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">AIMA Documents Review</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">NIF Address Update</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Legal Letters</a><a class="block w-full text-left px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium border-t border-gray-50" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Rental Contract Review</a></div></div></div></div></div></div><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors inline-block" data-rd-scroll="how-it-works" href="index.html#how-it-works">How it works</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="articles.html">Articles</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="faq.html">FAQ</a><a class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors" href="contacts.html">Contact</a><a href="form.html"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[&gt;svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium" data-slot="button">Request Service</span></a></div><button aria-expanded="false" aria-label="Open menu" class="md:hidden p-2 text-gray-600 hover:text-blue-600 transition-colors" data-rd-nav-toggle="" type="button"><svg class="lucide lucide-menu h-6 w-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></div>
+        <div class="md:hidden border-t border-gray-100 bg-white" data-rd-nav-mobile>
+          <div class="px-4 py-4 space-y-3">
+            <a href="about.html" class="block w-full text-left py-2 text-gray-600 font-medium">About Us</a>
+            <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-2 text-gray-600 font-medium">Services</a>
+            <div class="pl-4 space-y-2 border-l-2 border-blue-50 ml-2 my-1">
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF</a>
+              <a href="index.html#services" data-rd-scroll="services" class="block w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium">NIF &amp; Tax Representative</a>
+              <button type="button" data-rd-nav-subtoggle aria-expanded="false" class="w-full text-left py-1 text-sm text-gray-500 hover:text-blue-600 font-medium flex items-center justify-between">
+                Other Legal Services
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+              </button>
+              <div data-rd-nav-sub class="pl-4 space-y-2 mt-1 border-l border-gray-100 ml-2">
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">AIMA Documents Review</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">NIF Address Update</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Legal Letters</a>
+                <a href="index.html#other-legal-services" data-rd-scroll="other-legal-services" class="block w-full text-left py-1 text-xs text-gray-500 hover:text-blue-600 font-medium">Rental Contract Review</a>
               </div>
-              <div class="article-content">
-                <p>The Importance of the NIF When Signing a Rental Contract</p>
-              </div>
-            </article>
-          </a>
-          <a href="rental-contract.html">
-            <article class="article-card">
-              <div class="article-image">
-                <img
-                  src="assets/images/articles/rental-contract.jpeg"
-                  alt="Tax Guide"
-                />
-              </div>
-              <div class="article-content">
-                <p>Rental Contract: An Essential Document</p>
-              </div>
-            </article>
-          </a>
-
-          <a href="navegante-pass.html">
-            <article class="article-card">
-              <div class="article-image">
-                <img
-                  src="assets/images/articles/navegante-pass.jpeg"
-                  alt="Navegante Pass"
-                />
-              </div>
-              <div class="article-content">
-                <p>
-                  NAVEGANTE PASS FOR ERASMUS STUDENTS: TRAVEL FOR FREE IN LISBON
-                </p>
-              </div>
-            </article>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="footer-content">
-        <!-- Services Column -->
-        <div class="footer-column">
-          <h4>OUR SERVICES</h4>
-          <ul>
-            <li>
-              <a href="index.html#services">NIF - Portuguese Tax Number</a>
-            </li>
-            <li>
-              <a href="index.html#tax-representative">Tax Representative</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Contacts Column -->
-        <div class="footer-column">
-          <h4>CONTACTS</h4>
-          <ul>
-            <li><a href="tel:+351913836608">+351 913 836 608</a></li>
-            <li>
-              <a href="mailto:info@nif4erasmus.com">info@nif4erasmus.com</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Callback Column -->
-        <div class="footer-column">
-          <h4>REQUEST A CALLBACK</h4>
-          <p>Enter your phone number, we will contact by Whatsapp.</p>
-          <div class="callback-form">
-            <div class="phone-input">
-              <input type="tel" id="callback-phone" class="phone-field" />
             </div>
-            <button class="contact-btn">Contact me</button>
+            <a href="index.html#how-it-works" data-rd-scroll="how-it-works" class="block w-full text-left py-2 text-gray-600 font-medium">How it works</a>
+            <a href="articles.html" class="block w-full text-left py-2 text-gray-600 font-medium">Articles</a>
+            <a href="faq.html" class="block w-full text-left py-2 text-gray-600 font-medium">FAQ</a>
+            <a href="contacts.html" class="block w-full text-left py-2 text-gray-600 font-medium">Contact</a>
+            <a href="form.html" class="block w-full mt-4"><span class="inline-flex items-center justify-center whitespace-nowrap text-sm transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium w-full">Request Service</span></a>
+          </div>
+        </div>
+</nav>
+    <main id="main" class="flex-grow">
+      <div class="bg-white">
+      <div class="fixed top-0 left-0 h-1 bg-blue-600 z-[60] transition-all duration-100" style="width:0%" data-rd-article-progress></div>
+      <div class="pt-24 pb-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <a href="articles.html" class="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 mb-10 group transition-colors"><svg class="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="4" y2="12"/><polyline points="11 5 4 12 11 19"/></svg>Back to articles</a>
+
+          <div class="bg-white rounded-3xl shadow-md overflow-hidden mb-12 border border-gray-100">
+            <div class="h-64 md:h-80 lg:h-[24rem] w-full relative">
+              <img src="assets/images/articles/renting-no-scams.jpeg" alt="Renting a House or Room in Portugal Without Falling for Scams" class="w-full h-full object-cover" />
+              <div class="absolute top-6 left-6"><span class="bg-blue-600 text-white text-sm font-bold px-4 py-2 rounded-full uppercase tracking-wider shadow-md">Living</span></div>
+            </div>
+            <div class="p-8 sm:p-12 lg:p-16">
+              <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-8">Renting a House or Room in Portugal Without Falling for Scams</h1>
+              <div class="flex flex-wrap items-center text-sm sm:text-base text-gray-600 gap-y-4">
+                <div class="flex items-center mr-8"><svg class="w-5 h-5 mr-2 text-blue-600" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span class="font-semibold text-gray-900">NIF4Erasmus Team</span></div>
+                <div class="flex items-center"><svg class="w-5 h-5 mr-2 text-gray-400" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg><span class="font-medium">June 20, 2025</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col lg:flex-row gap-16 relative">
+            <div class="flex-grow w-full">
+<div id="start" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Finding the Right Place: <span class="text-blue-600">Where to Start</span></h2>
+<div class="text-lg text-gray-600 leading-relaxed mb-6">Moving to Portugal as an international student is an exciting adventure, and one of the very first and most important steps is finding a place to live.</div>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Unfortunately, the rental market also comes with some risks, especially for newcomers who are not yet familiar with the local context. According to data released by the Public Security Police (PSP), there were 1,500 reports of rental fraud involving fake property listings in 2024 alone.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">This article is a collection of best practices and red flags to watch out for. It&rsquo;s not a strict rulebook, but it can help you avoid trouble and feel more confident and secure while looking for accommodation.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Start with dedicated platforms for finding properties. Some of the most well-known and widely used are:</p>
+<ul class="space-y-3 my-6 ml-4">
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Idealista.pt</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Imovirtual</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Uniplaces</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Spotahome</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Inlife Housing</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Flatio</span></li>
+</ul>
+<div class="bg-purple-50 border-l-4 border-purple-500 p-6 rounded-r-xl my-8"><h4 class="flex items-center text-purple-900 font-bold mb-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info w-5 h-5 mr-2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Social Media &amp; Community Search</h4><div class="text-purple-800 leading-relaxed text-sm sm:text-base"><p class="mb-2">You can also search in Facebook groups dedicated to students or Erasmus communities, but be extra cautious &mdash; not all listings in these groups are verified or legitimate.</p></div></div>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Additionally, check if you know someone who has already lived in Portugal, especially in the city where you&rsquo;ll be doing your Erasmus. And don&rsquo;t forget to see if there are student residences in your destination city &mdash; they might be a good option for you.</p>
+</div>
+
+<div id="warning-signs" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6"><span class="text-blue-600">Warning Signs</span> in Listings</h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Here are some signs that a listing might be a scam:</p>
+<div class="bg-gray-50 border border-gray-100 rounded-2xl p-8 mt-8 shadow-sm"><h3 class="text-lg font-bold text-gray-900 mb-5 flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert w-5 h-5 mr-2 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg>Red Flags:</h3><div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x w-4 h-4 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">The &ldquo;owner&rdquo; claims to be outside of Portugal and cannot show the property.</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert w-4 h-4 text-blue-600" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">An offer with a price that&rsquo;s too good to be true.</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x w-4 h-4 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">They ask you to pay upfront (rent or deposit) before you even visit the place.</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert w-4 h-4 text-blue-600" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">They insist on closing the deal quickly, creating a sense of urgency or pressure, even threatening that you&rsquo;ll lose an &ldquo;amazing discount.&rdquo;</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x w-4 h-4 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">They use untraceable payment methods.</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert w-4 h-4 text-blue-600" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">Listing with vague descriptions.</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x w-4 h-4 text-blue-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">They refuse video calls or avoid providing clear information.</span></div>
+<div class="flex items-start"><div class="bg-white p-2 rounded-lg shadow-sm border border-gray-100 mr-3 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert w-4 h-4 text-blue-600" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg></div><span class="text-sm font-medium text-gray-700 pt-1">The images look generic or appear in other listings.</span></div>
+</div></div>
+</div>
+
+<blockquote class="relative my-16 bg-blue-600 text-white p-8 sm:p-12 rounded-3xl shadow-xl overflow-hidden"><div class="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-white opacity-10 rounded-full blur-2xl"></div><div class="absolute bottom-0 left-0 -mb-8 -ml-8 w-32 h-32 bg-yellow-400 opacity-20 rounded-full blur-2xl"></div><div class="relative z-10 text-xl sm:text-2xl font-medium leading-relaxed italic text-center">&ldquo;If an offer seems <span class="text-yellow-300 font-bold">too good to be true</span>, it probably is. Never rush into transferring money without verifying the property first.&rdquo;</div></blockquote>
+
+<div id="verify" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">How to Verify if a Listing Is <span class="text-blue-600">Reliable</span></h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Before making any decisions, try to confirm the authenticity of the offer:</p>
+<ul class="space-y-3 my-6 ml-4">
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Request an in-person visit or, if you&rsquo;re not yet in Portugal, a video call.</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Search the address on Google Maps to see if the building or house actually exists.</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Search the name of the landlord, real estate agency, or the company responsible.</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Do a reverse image search on Google to check if the images appear in other listings.</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">Compare the price with similar properties in the same area.</span></li>
+<li class="flex items-start"><div class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-600 mr-3 flex-shrink-0"></div><span class="text-gray-600 text-lg leading-relaxed">If possible, ask for help from someone who already lives in Portugal or speaks Portuguese.</span></li>
+</ul>
+</div>
+
+<div id="contract" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6"><span class="text-blue-600">Rental Contract</span>: An Essential Document</h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Regardless of the lease duration, always demand a written contract! This document should include, among other things:</p>
+<div class="flex flex-col sm:flex-row flex-wrap gap-6 my-8">
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users w-6 h-6" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">Tenant &amp; Landlord Info</h3><p class="text-gray-600 text-sm leading-relaxed">The information of both the landlord and the tenant.</p></div>
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text w-6 h-6" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">Payment Terms</h3><p class="text-gray-600 text-sm leading-relaxed">The monthly rent amount, the payment due date, the contract duration and the requested security deposit.</p></div>
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-6 h-6" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">Included Expenses</h3><p class="text-gray-600 text-sm leading-relaxed">Which expenses are (or are not) included.</p></div>
+</div>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Never provide sensitive personal documents unless there is a clear need for signing a rental contract.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Additionally, it is important for the tenant to have and provide their NIF (tax identification number) so that it is included in the rental contract. This is essential to ensure their rights and protect against any landlord abuses.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">If you want to learn more about rental contracts in Portugal, understand some legal limits imposed on landlords, and get to know your rights, <a class="text-blue-600 font-medium hover:underline" href="rental-contract.html">click on our article here</a>.</p>
+</div>
+
+<div id="nif" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Why Do You Need a <span class="text-blue-600">NIF</span> to Rent a Home in Portugal?</h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">For a contract to be unequivocally valid under the law, it must be declared to the Finan&ccedil;as, that is, the Portuguese Tax and Customs Authority (Autoridade Tribut&aacute;ria e Aduaneira), and for this, both parties need to have a NIF (tax identification number).</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">For this reason, it&rsquo;s very important that you obtain your Portuguese NIF &mdash; you can even do this before you start searching for housing or arrive in Portugal. If you don&rsquo;t have your NIF yet, the good news is that NIF4Erasmus takes care of everything for you, 100% online, offering the simplest and most accessible process on the market.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">To learn more about the importance of the NIF when signing your rental contract, <a class="text-blue-600 font-medium hover:underline" href="nif-importance.html">check out our article</a>.</p>
+</div>
+
+<div id="support" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">You&rsquo;re Not Alone!</h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">If you have any doubts, don&rsquo;t hesitate to seek help:</p>
+<div class="flex flex-col sm:flex-row flex-wrap gap-6 my-8">
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap w-6 h-6" aria-hidden="true"><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">University Support</h3><p class="text-gray-600 text-sm leading-relaxed">Universities have support offices for international students.</p></div>
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users w-6 h-6" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">Student Communities</h3><p class="text-gray-600 text-sm leading-relaxed">There are Erasmus groups, student associations, and forums with useful tips.</p></div>
+<div class="flex-1 min-w-[250px] bg-white border-2 border-gray-100 hover:border-blue-400 transition-colors rounded-2xl p-6 shadow-sm"><div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield w-6 h-6" aria-hidden="true"></svg></div><h3 class="text-xl font-bold text-gray-900 mb-2">NIF4Erasmus</h3><p class="text-gray-600 text-sm leading-relaxed">We are available to guide you legally with practical information and personalized support tailored to your needs. Get in touch!</p></div>
+</div>
+</div>
+
+<div id="takeaways" class="mb-16 scroll-mt-32"><h2 class="text-2xl font-medium text-gray-800 mb-6">Key <span class="text-blue-600">Takeaways</span></h2>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Finding a house or room in Portugal can seem complicated at first, but with the right information and caution, it&rsquo;s perfectly possible to avoid scams.</p>
+<p class="text-lg text-gray-600 leading-relaxed mb-6">Remember: be wary of rushing, check everything you can, and always ask for a legal rent receipt. And, of course, make sure you get your NIF sorted from the start &mdash; it&rsquo;s the key to formalizing everything safely.</p>
+</div>
+
+              <div class="mt-16 bg-blue-600 rounded-3xl p-10 text-white relative overflow-hidden group">
+                <div class="absolute top-0 right-0 -mt-10 -mr-10 w-40 h-40 bg-white/10 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
+                <div class="relative z-10 text-center sm:text-left">
+                  <h3 class="text-3xl font-bold mb-4 tracking-tight">Need help getting your NIF?</h3>
+                  <p class="text-blue-100 text-xl mb-8 leading-relaxed max-w-2xl">Skip the queues and bureaucracy. Our lawyers represent you before the Portuguese Tax Authority, so you can get your Portuguese NIF online without the stress.</p>
+                  <a href="form.html" class="inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 outline-none h-9 bg-white text-blue-600 hover:bg-gray-100 font-bold px-10 py-6 text-lg rounded-2xl shadow-xl transition-all hover:scale-105">Request NIF Assistance</a>
+                </div>
+              </div>
+
+              <div class="mt-24">
+                <div class="flex items-center justify-between mb-8">
+                  <h3 class="text-2xl font-bold text-gray-900">Read next</h3>
+                  <a href="articles.html" class="text-blue-600 font-bold hover:underline flex items-center gap-1">View all <svg class="w-4 h-4" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg></a>
+                </div>
+                <a href="rental-contract.html" class="group block bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                  <div class="flex flex-col md:flex-row h-full">
+                    <div class="md:w-1/3 aspect-[4/3] md:aspect-square overflow-hidden"><img src="assets/images/articles/rental-contract.jpeg" alt="Rental Contract in Portugal: An Essential Document for Students" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" /></div>
+                    <div class="p-8 flex flex-col justify-center md:w-2/3">
+                      <span class="text-blue-600 text-sm font-bold uppercase tracking-wider mb-2">Guides</span>
+                      <h4 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors">Rental Contract in Portugal: An Essential Document for Students</h4>
+                      <p class="text-gray-500 line-clamp-2">Explore more essential guides for your stay in Portugal and make your transition smoother.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-
-      <!-- Footer Bottom -->
-      <div class="footer-bottom">
-        <div class="footer-links">
-          <a href="privacy-policy.html">Privacy Policy</a> |
-          <a href="terms-conditions.html">Terms and Conditions</a>
-        </div>
-        <div class="social-links">
-          <a
-            href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/facebook-icon.png" alt="Facebook" />
-          </a>
-          <a
-            href="https://www.instagram.com/nif4erasmus/"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/instagram-icon.png" alt="Instagram" />
-          </a>
-          <a
-            href="https://www.tiktok.com/@nif4erasmus"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="assets/images/tiktok.png" alt="Tiktok" />
-          </a>
-
-          <a href="https://wa.me/351913836608" target="_blank" rel="noopener">
-            <img src="assets/images/whatsapp.png" alt="WhatsApp" />
-          </a>
-        </div>
       </div>
-    </footer>
 
-    <script src="scripts/main.js"></script>
+    </main>
+    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900 text-gray-400"><div class="max-w-7xl mx-auto"><div class="grid md:grid-cols-4 gap-12 mb-12"><div><div class="mb-6"><img alt="NIF4Erasmus" class="h-8 w-auto brightness-0 invert opacity-90" src="assets/fg/logo-no-background-CCiE5oLl.png"/></div><p class="text-sm leading-relaxed font-medium">Helping international students get their Portuguese NIF without the stress.</p></div><div><h4 class="text-white font-bold mb-6">Services</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF (Portuguese Tax Number)</a></li><li><a class="hover:text-white transition-colors text-sm" href="form.html">NIF and Tax Representative</a></li><li><a class="hover:text-white transition-colors text-left w-full text-sm inline-block" data-rd-scroll="other-legal-services" href="index.html#other-legal-services">Other Legal Services</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Support</h4><ul class="space-y-4 text-sm font-medium"><li><a class="hover:text-white transition-colors" href="about.html">About Us</a></li><li><a class="hover:text-white transition-colors" href="faq.html">FAQ</a></li><li><a class="hover:text-white transition-colors" href="contacts.html">Contact Us</a></li></ul></div><div><h4 class="text-white font-bold mb-6">Contact</h4><ul class="space-y-4 text-sm font-medium"><li>info@nif4erasmus.com</li></ul><div class="mt-6 flex gap-4"><a aria-label="Instagram" class="text-gray-400 hover:text-white transition-colors" href="https://www.instagram.com/nif4erasmus/" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-instagram w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a><a aria-label="Facebook" class="text-gray-400 hover:text-white transition-colors" href="https://www.facebook.com/people/NIF-4-Erasmus/61571569951503/?locale=pt_PT" rel="noopener noreferrer" target="_blank"><svg class="lucide lucide-facebook w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a aria-label="TikTok" class="text-gray-400 hover:text-white transition-colors" href="https://www.tiktok.com/@nif4erasmus" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.12-3.44-3.17-3.64-5.46-.22-2.18.73-4.4 2.46-5.71 1.48-1.12 3.42-1.57 5.25-1.19.01 1.38-.01 2.76.01 4.14-.94-.28-1.95-.3-2.88.08-1.15.48-1.89 1.6-1.84 2.84.05 1.25.96 2.31 2.18 2.61 1.41.34 2.91-.25 3.65-1.47.38-.63.53-1.36.5-2.09.04-5.32 0-10.65.02-15.98z"></path></svg></a></div></div></div><div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-medium"><div>© 2025 NIF4Erasmus. All rights reserved.</div><div class="flex gap-8"><a class="hover:text-white transition-colors" href="privacy-policy.html">Privacy Policy</a><a class="hover:text-white transition-colors" href="terms-conditions.html">Terms of Service</a></div></div></div></footer>
+
+    <script src="scripts/main.js" defer></script>
+    <script src="assets/js/redesign.js" defer></script>
+  </div>
   </body>
 </html>
