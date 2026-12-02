@@ -175,4 +175,16 @@
   if (refTag) {
     refTag.textContent = "#" + Math.random().toString(36).substring(2, 8).toUpperCase();
   }
+
+  // ---------- Hero video: start automatically (muted videos are allowed to autoplay) ----------
+  document.querySelectorAll("video[autoplay]").forEach(function (v) {
+    v.muted = true;
+    v.setAttribute("muted", "");
+    var start = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    start();
+    v.addEventListener("loadeddata", start);
+    ["pointerdown", "touchstart", "scroll", "keydown"].forEach(function (ev) {
+      window.addEventListener(ev, function once() { if (v.paused) start(); window.removeEventListener(ev, once); }, { passive: true });
+    });
+  });
 })();
